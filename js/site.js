@@ -21,6 +21,18 @@ document.addEventListener('click', event => {
   if (!hasLightDismiss && target.matches('dialog[closedby="any"]') && isOutside(target, event)) target.close();
 });
 
+const holidayBanner = document.getElementById('holiday-banner');
+
+function updateHolidayBanner() {
+  holidayBanner.hidden = Date.now() >= Date.parse(holidayBanner.dataset.ends);
+}
+
+if (holidayBanner) {
+  updateHolidayBanner();
+  setInterval(updateHolidayBanner, 30_000);
+  document.addEventListener('visibilitychange', updateHolidayBanner);
+}
+
 function pageName(url) {
   const { origin, pathname } = new URL(url, location.href);
   return origin + pathname.replace(/(index)?(\.html)?$/, '');

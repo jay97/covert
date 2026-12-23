@@ -56,6 +56,7 @@
     --linen: #f0e8dc;
     --espresso: #5c4a38;
     --ink: #2b1f15;
+    --pine: #24402f;
     --overlay: rgb(43 31 21 / 0.92);
 
     --text: var(--espresso);
@@ -73,6 +74,7 @@
     --gutter: clamp(1.25rem, 4vw, 1.75rem);
     --header-width: 1200px;
     --radius: 2px;
+    --string-lights: url("data:image/svg+xml,%3Csvg viewBox='0 0 80 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 1Q40 17 80 1' fill='none' stroke='%23d9c2a7' stroke-opacity='.6'/%3E%3Cellipse cx='16' cy='10' rx='2.6' ry='4' fill='%23e0645a'/%3E%3Cellipse cx='40' cy='13' rx='2.6' ry='4' fill='%23ecbd55'/%3E%3Cellipse cx='64' cy='10' rx='2.6' ry='4' fill='%23f2e4bb'/%3E%3C/svg%3E");
     --grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 
@@ -211,6 +213,41 @@
       width: 16px;
       height: 1.5px;
       background: var(--text-soft);
+    }
+  }
+
+  .holiday-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    gap: 6px 28px;
+    padding: 30px var(--gutter) 14px;
+    background: var(--string-lights) center top / 80px 20px repeat-x var(--pine);
+    color: var(--cream);
+
+    h2 {
+      font-size: 1.25rem;
+      font-style: italic;
+      line-height: 1.2;
+    }
+
+    dl {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 28px;
+      font: var(--size-small) / 1.6 var(--mono);
+    }
+
+    dl > div {
+      display: flex;
+      gap: 10px;
+      white-space: nowrap;
+    }
+
+    dt {
+      color: var(--tan);
     }
   }
 

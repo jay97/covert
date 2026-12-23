@@ -3,9 +3,15 @@ import { loadMenu, renderMenu } from './menu.js';
 
 const byId = id => document.getElementById(id);
 
-const { openingHoursSpecification: openingHours } = JSON.parse(byId('business').textContent);
+const {
+  openingHoursSpecification: weeklyHours,
+  specialOpeningHoursSpecification: specialHours = [],
+} = JSON.parse(byId('business').textContent);
 const newYorkTime = new Intl.DateTimeFormat('en-US', {
   timeZone: 'America/New_York',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
   weekday: 'long',
   hour: '2-digit',
   minute: '2-digit',
@@ -14,10 +20,13 @@ const newYorkTime = new Intl.DateTimeFormat('en-US', {
 
 function isOpen(date) {
   const parts = newYorkTime.formatToParts(date).map(({ type, value }) => [type, value]);
-  const { weekday, hour, minute } = Object.fromEntries(parts);
+  const { year, month, day, weekday, hour, minute } = Object.fromEntries(parts);
+  const today = `${year}-${month}-${day}`;
   const time = `${hour}:${minute}`;
-  return openingHours.some(({ dayOfWeek, opens, closes }) =>
-    [dayOfWeek].flat().includes(weekday) && time >= opens && time < closes);
+  const specialToday = specialHours.filter(({ validFrom, validThrough }) => today >= validFrom && today <= validThrough);
+  const weeklyToday = weeklyHours.filter(({ dayOfWeek }) => [dayOfWeek].flat().includes(weekday));
+  const hoursToday = specialToday.length ? specialToday : weeklyToday;
+  return hoursToday.some(({ opens, closes }) => time >= opens && time < closes);
 }
 
 function updateOpenSign() {
