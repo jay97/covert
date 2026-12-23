@@ -130,3 +130,20 @@ loadMenu()
   .then(sections => byId('menu').replaceChildren(...renderMenu(sections)))
   .catch(error => console.warn('Menu unavailable:', error));
 showBar().catch(error => console.warn('Bar details unavailable:', error));
+
+const SCROLL_SETTLED_MS = 150;
+const gallery = document.querySelector('.gallery-scroll');
+let currentPhoto = 0;
+let settleTimer;
+
+gallery.addEventListener('scroll', () => {
+  clearTimeout(settleTimer);
+  settleTimer = setTimeout(() => {
+    currentPhoto = Math.round(gallery.scrollLeft / gallery.clientWidth);
+  }, SCROLL_SETTLED_MS);
+}, { passive: true });
+
+gallery.addEventListener('click', () => {
+  currentPhoto = (currentPhoto + 1) % gallery.children.length;
+  gallery.scrollTo({ left: currentPhoto * gallery.clientWidth });
+});

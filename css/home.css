@@ -73,15 +73,10 @@
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
-    scroll-marker-group: after;
+    cursor: pointer;
 
-    &::scroll-marker-group {
-      position: absolute;
-      inset: auto 0 14px;
-      z-index: 2;
-      display: flex;
-      justify-content: center;
-      gap: 10px;
+    @media (prefers-reduced-motion: no-preference) {
+      scroll-behavior: smooth;
     }
 
     &:focus-visible {
@@ -98,18 +93,6 @@
       scroll-snap-align: start;
       filter: saturate(0.45) sepia(0.35) brightness(0.88) contrast(1.08);
       user-select: none;
-
-      &::scroll-marker {
-        content: "" / attr(alt);
-        width: 8px;
-        height: 8px;
-        border: 1px solid var(--cream);
-        border-radius: 50%;
-      }
-
-      &::scroll-marker:target-current {
-        background: var(--cream);
-      }
     }
   }
 
