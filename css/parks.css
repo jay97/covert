@@ -1,0 +1,80 @@
+@layer page {
+  .park {
+    margin-bottom: 20px;
+    padding: clamp(24px, 5vw, 32px) clamp(16px, 4vw, 24px);
+    border: 1px solid rgb(106 165 106 / 0.28);
+    border-radius: var(--radius);
+    background: rgb(106 165 106 / 0.05);
+
+    h2 {
+      margin-bottom: 6px;
+      color: var(--text);
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      font-style: italic;
+      line-height: 1.2;
+    }
+
+    h3 {
+      margin-block: 24px 8px;
+      color: var(--text-soft);
+      font: var(--size-micro) var(--mono);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    > p {
+      font: 300 0.9875rem / 1.82 var(--serif);
+    }
+
+    .chips {
+      margin-top: 14px;
+    }
+
+    .park-address,
+    .park-source {
+      color: var(--text-soft);
+      font: var(--size-micro) / 1.5 var(--mono);
+    }
+
+    .park-address {
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgb(106 165 106 / 0.28);
+    }
+
+    .park-source {
+      margin-top: 14px;
+    }
+  }
+
+  .park-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    color: var(--text-soft);
+    font: var(--size-micro) var(--mono);
+  }
+
+  .park-type,
+  .park-facilities li {
+    padding: 3px 8px;
+    border: 1px solid rgb(79 141 106 / 0.4);
+    border-radius: var(--radius);
+    color: #33614a;
+  }
+
+  .park-facilities {
+    font: var(--size-micro) var(--mono);
+  }
+
+  .park svg {
+    width: 14px;
+    height: 14px;
+    margin-right: 6px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}

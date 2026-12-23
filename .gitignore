@@ -1,4 +1,5 @@
-.claude/
-covert/
+.*/
 .DS_Store
 *.xmp
+covert/
+instructions/

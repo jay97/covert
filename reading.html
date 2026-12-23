@@ -1,460 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Reading — Covert Coffee | Bushwick Brooklyn</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Reading · Covert Coffee | Bushwick Brooklyn</title>
   <meta name="description" content="Featured books on the shelf at Covert Coffee, 1643 Broadway, Bushwick Brooklyn.">
-  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.covert.nyc/reading.html">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23594A3C' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M17 8h1a4 4 0 0 1 0 8h-1'/><path d='M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z'/><line x1='6' y1='2' x2='6' y2='4'/><line x1='10' y1='2' x2='10' y2='4'/><line x1='14' y1='2' x2='14' y2='4'/></svg>">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Covert Coffee">
+  <meta property="og:title" content="Reading · Covert Coffee">
+  <meta property="og:description" content="Featured books on the shelf at Covert Coffee, 1643 Broadway, Bushwick Brooklyn.">
+  <meta property="og:url" content="https://www.covert.nyc/reading.html">
+  <meta property="og:image" content="https://www.covert.nyc/photos/homepage%20gallery/1.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="The Covert Coffee storefront on Broadway">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f0e8dc">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+French+Canon:ital@0;1&family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --cream:    #F2E4BB;
-      --tan:      #D9C2A7;
-      --blush:    #F2E2CE;
-      --linen:    #F2ECE4;
-      --espresso: #594A3C;
-      --ink:      #2a211a;
-      --mono:     "JetBrains Mono", "Courier New", monospace;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html {
-      background: var(--linen);
-      color: var(--ink);
-      font-family: "IM Fell French Canon", serif;
-      font-size: 17px;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
-
-    body::before {
-      content: '';
-      position: fixed; inset: 0;
-      pointer-events: none;
-      z-index: 1000;
-      opacity: 0.046;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
-      background-size: 180px;
-    }
-
-    /* ── NAV ── */
-    nav {
-      position: relative;
-      top: 0; left: 0; right: 0;
-      z-index: 800;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 28px;
-      height: 56px;
-      background: var(--linen);
-      border-bottom: 1px solid rgba(89,74,60,0.1);
-      gap: 16px;
-    }
-    .nav-logo img { height: 22px; width: auto; display: block; opacity: 0.82; flex-shrink: 0; }
-    .nav-right { display: flex; align-items: center; gap: 14px; }
-
-    /* hamburger */
-    .hamburger {
-      background: none;
-      border: 1px solid rgba(92,74,56,0.18);
-      border-radius: 2px;
-      padding: 7px 9px;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      -webkit-tap-highlight-color: transparent;
-      transition: border-color 0.2s;
-    }
-    .hamburger:hover { border-color: rgba(92,74,56,0.4); }
-    .hamburger span {
-      display: block; width: 16px; height: 1.5px;
-      background: var(--espresso); opacity: 0.5; border-radius: 1px;
-    }
-
-    /* drawer */
-    .nav-drawer {
-      display: none;
-      position: fixed; inset: 0;
-      z-index: 9500;
-      background: rgba(43,31,21,0.88);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-    }
-    .nav-drawer.open { display: flex; animation: fadeIn 0.2s ease both; }
-    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-    .nav-drawer-inner {
-      margin-left: auto;
-      width: 280px; max-width: 85vw; height: 100%;
-      background: var(--linen);
-      padding: 28px 24px;
-      overflow-y: auto;
-      display: flex; flex-direction: column; gap: 0;
-      animation: slideIn 0.25s ease both;
-    }
-    @keyframes slideIn { from { transform: translateX(100%); } to { transform: translateX(0); } }
-    .drawer-close {
-      align-self: flex-end;
-      background: none;
-      border: 1px solid rgba(92,74,56,0.18);
-      border-radius: 2px;
-      font-family: var(--mono);
-      font-size: 0.62rem;
-      color: var(--espresso);
-      opacity: 0.5;
-      cursor: pointer;
-      padding: 6px 10px;
-      margin-bottom: 28px;
-      -webkit-tap-highlight-color: transparent;
-      transition: opacity 0.15s;
-    }
-    .drawer-close:hover { opacity: 0.9; }
-    .drawer-section-label {
-      font-family: var(--mono);
-      font-size: 0.48rem;
-      letter-spacing: 0.14em;
-      color: var(--espresso);
-      opacity: 0.28;
-      text-transform: uppercase;
-      margin: 20px 0 10px;
-    }
-    .drawer-section-label:first-of-type { margin-top: 0; }
-    .drawer-link {
-      display: block;
-      font-family: "IM Fell French Canon", serif;
-      font-size: 1.1rem;
-      color: var(--espresso);
-      text-decoration: none;
-      padding: 10px 0;
-      border-bottom: 1px solid rgba(92,74,56,0.07);
-      transition: opacity 0.15s;
-      opacity: 0.78;
-    }
-    .drawer-link:hover { opacity: 1; }
-    .drawer-link:last-child { border-bottom: none; }
-
-    /* wholesale dropdown in drawer */
-    .drawer-dropdown { border-bottom: 1px solid rgba(92,74,56,0.07); }
-    .drawer-dropdown-toggle {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      width: 100%;
-      background: none;
-      border: none;
-      font-family: "IM Fell French Canon", serif;
-      font-size: 1.1rem;
-      color: var(--espresso);
-      text-align: left;
-      padding: 10px 0;
-      cursor: pointer;
-      opacity: 0.78;
-      transition: opacity 0.15s;
-    }
-    .drawer-dropdown-toggle:hover { opacity: 1; }
-    .drawer-dropdown-toggle .dd-arrow {
-      font-size: 0.7rem;
-      opacity: 0.4;
-      transition: transform 0.25s ease;
-    }
-    .drawer-dropdown.open .dd-arrow { transform: rotate(90deg); }
-    .drawer-dropdown-content {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.3s ease, padding 0.3s ease;
-      padding: 0 0 0 4px;
-    }
-    .drawer-dropdown.open .drawer-dropdown-content {
-      max-height: 120px;
-      padding: 0 0 12px 4px;
-    }
-    .drawer-dropdown-content .dd-line {
-      font-family: "Averia Serif Libre", serif;
-      font-weight: 300;
-      font-size: 0.88rem;
-      color: var(--espresso);
-      opacity: 0.55;
-      line-height: 1.6;
-    }
-    .drawer-dropdown-content .dd-line a {
-      color: var(--espresso);
-      text-decoration: none;
-      border-bottom: 1px dotted rgba(92,74,56,0.25);
-    }
-    .drawer-dropdown-content .dd-line a:hover { opacity: 1; }
-
-    /* ── PAGE HEADER ── */
-    .page-header {
-      padding: 60px 28px 40px;
-      max-width: 680px;
-      margin: 0 auto;
-    }
-    .mono-label {
-      font-family: var(--mono);
-      font-weight: 300;
-      font-size: 0.6rem;
-      letter-spacing: 0.08em;
-      color: var(--espresso);
-      opacity: 0.38;
-      margin-bottom: 8px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .mono-label::before { content: '//'; opacity: 0.5; }
-    .page-header h1 {
-      font-size: clamp(2rem, 6vw, 3.2rem);
-      font-style: italic;
-      font-weight: 400;
-      color: var(--espresso);
-      line-height: 1.12;
-      margin-bottom: 14px;
-    }
-    .page-header .sub {
-      font-family: "Averia Serif Libre", serif;
-      font-weight: 300;
-      font-size: 1rem;
-      line-height: 1.8;
-      opacity: 0.58;
-    }
-
-    /* ── CONTENT ── */
-    .content {
-      max-width: 680px;
-      margin: 0 auto;
-      padding: 0 28px 80px;
-    }
-
-    /* ── BOOK CARD ── */
-    .book-card {
-      padding: 36px 0 36px;
-      border-bottom: 1px solid rgba(89,74,60,0.09);
-    }
-    .book-card:last-child { border-bottom: none; }
-
-    .book-meta {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 10px;
-    }
-    .book-badge {
-      font-family: var(--mono);
-      font-size: 0.52rem;
-      letter-spacing: 0.07em;
-      color: var(--espresso);
-      border: 1px solid rgba(89,74,60,0.18);
-      padding: 2px 8px;
-      border-radius: 2px;
-      opacity: 0.5;
-    }
-    .book-rating {
-      font-family: var(--mono);
-      font-size: 0.52rem;
-      letter-spacing: 0.06em;
-      color: var(--espresso);
-      opacity: 0.42;
-    }
-
-    .book-title {
-      font-size: clamp(1.2rem, 3.5vw, 1.65rem);
-      font-style: italic;
-      font-weight: 400;
-      color: var(--espresso);
-      line-height: 1.25;
-      margin-bottom: 6px;
-    }
-    .book-author {
-      font-family: var(--mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.05em;
-      color: var(--espresso);
-      opacity: 0.45;
-      margin-bottom: 16px;
-    }
-    .book-desc {
-      font-family: "Averia Serif Libre", serif;
-      font-weight: 300;
-      font-size: 0.95rem;
-      line-height: 1.82;
-      color: var(--ink);
-      opacity: 0.72;
-      margin-bottom: 18px;
-    }
-    .book-details {
-      font-family: var(--mono);
-      font-size: 0.52rem;
-      letter-spacing: 0.04em;
-      color: var(--espresso);
-      opacity: 0.32;
-      margin-bottom: 8px;
-    }
-    .book-rec {
-      font-family: var(--mono);
-      font-size: 0.52rem;
-      letter-spacing: 0.04em;
-      color: var(--espresso);
-      opacity: 0.4;
-      font-style: italic;
-      margin-bottom: 16px;
-    }
-    .book-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .book-link {
-      font-family: var(--mono);
-      font-size: 0.54rem;
-      font-weight: 300;
-      letter-spacing: 0.04em;
-      color: var(--espresso);
-      text-decoration: none;
-      border: 1px solid rgba(89,74,60,0.18);
-      background: rgba(89,74,60,0.02);
-      padding: 5px 12px;
-      border-radius: 2px;
-      transition: background 0.15s, border-color 0.15s;
-      -webkit-tap-highlight-color: transparent;
-      opacity: 0.7;
-    }
-    .book-link:hover { background: rgba(89,74,60,0.07); border-color: rgba(89,74,60,0.36); opacity: 1; }
-
-    .section-divider {
-      height: 1px;
-      background: linear-gradient(to right, rgba(89,74,60,0.15), transparent);
-      margin: 8px 0;
-    }
-
-    /* ── REVEAL ── */
-    .reveal {
-      opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-    .reveal.visible { opacity: 1; transform: none; }
-
-    /* ── MOBILE ── */
-    @media (max-width: 600px) {
-      nav { padding: 0 18px; }
-      .content { padding: 0 20px 64px; }
-      .page-header { padding: 40px 20px 32px; }
-    }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;1,300&amp;family=IM+Fell+French+Canon:ital@0;1&amp;family=JetBrains+Mono:wght@300;400&amp;display=swap">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/reading.css">
+  <script type="module" src="/js/site.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav>
-    <a class="nav-logo" href="index.html">
-      <img src="logo.png" alt="Covert Coffee">
-    </a>
-    <div class="nav-right">
-      <button class="hamburger" onclick="document.getElementById('nav-drawer').classList.add('open')" aria-label="Menu">
+  <header class="site-header">
+    <a class="site-logo" href="/"><img src="/logo.webp" alt="Covert Coffee" width="304" height="88"></a>
+    <div class="site-header-end">
+      <button class="menu-toggle" type="button" command="show-modal" commandfor="nav-drawer" aria-label="Open navigation">
         <span></span><span></span><span></span>
       </button>
     </div>
-  </nav>
+  </header>
 
-  <div class="nav-drawer" id="nav-drawer" onclick="if(event.target===this)this.classList.remove('open')">
-    <div class="nav-drawer-inner">
-      <button class="drawer-close" onclick="document.getElementById('nav-drawer').classList.remove('open')">✕ close</button>
-
-      <div class="drawer-section-label">navigate</div>
-      <div id="drawer-nav-links"></div>
+  <dialog class="drawer" id="nav-drawer" closedby="any" aria-label="Navigation">
+    <div class="drawer-inner">
+      <button class="close-button" type="button" command="close" commandfor="nav-drawer">✕ close</button>
+      <p class="drawer-label">navigate</p>
+      <nav aria-label="Main">
+        <ul class="drawer-links" id="nav-links"></ul>
+      </nav>
     </div>
-  </div>
+  </dialog>
 
-  <div class="page-header">
-    <p class="mono-label">featured reading</p>
-    <h1>Reading</h1>
-  </div>
-
-  <div class="content">
-
-    <div class="book-card reveal">
-      <div class="book-meta">
-        <span class="book-badge">featured</span>
-        <span class="book-rating">4.56 · 4,416 ratings</span>
-      </div>
-      <div class="book-title">War Against All Puerto Ricans</div>
-      <div class="book-author">Nelson A. Denis · 2015</div>
-      <div class="book-desc">In 1950, after over fifty years of military occupation and colonial rule, the Nationalist Party of Puerto Rico staged an unsuccessful armed insurrection against the United States. Violence swept through the island: assassins were sent to kill President Harry Truman, gunfights roared in eight towns, police stations and post offices were burned down. In order to suppress this uprising, the US Army deployed thousands of troops and bombarded two towns, marking the first time in history that the US government bombed its own citizens. Through oral histories, personal interviews, eyewitness accounts, congressional testimony, and recently declassified FBI files, War Against All Puerto Ricans tells the story of a forgotten revolution and its context in Puerto Rico's history, from the US invasion in 1898 to the modern-day struggle for self-determination.</div>
-      <div class="book-details">400 pages · Nation Books</div>
-      <div class="book-rec">recommended by Aaron Mounier</div>
-      <div class="book-links">
-        <a class="book-link" href="https://www.goodreads.com/book/show/22928891-war-against-all-puerto-ricans" target="_blank" rel="noopener">↗ goodreads</a>
-      </div>
+  <main class="page" id="main">
+    <div class="page-header">
+      <p class="kicker">featured reading</p>
+      <h1>Reading</h1>
     </div>
 
-    <div class="section-divider"></div>
+    <div>
+      <article class="book reveal">
+        <p class="book-meta"><span class="book-badge">featured</span> 4.56 · 4,416 ratings</p>
+        <h2>War Against All Puerto Ricans</h2>
+        <p class="book-meta">Nelson A. Denis · 2015</p>
+        <p class="book-description">In 1950, after over fifty years of military occupation and colonial rule, the Nationalist Party of Puerto Rico staged an unsuccessful armed insurrection against the United States. Violence swept through the island: assassins were sent to kill President Harry Truman, gunfights roared in eight towns, police stations and post offices were burned down. In order to suppress this uprising, the US Army deployed thousands of troops and bombarded two towns, marking the first time in history that the US government bombed its own citizens. Through oral histories, personal interviews, eyewitness accounts, congressional testimony, and recently declassified FBI files, War Against All Puerto Ricans tells the story of a forgotten revolution and its context in Puerto Rico's history, from the US invasion in 1898 to the modern-day struggle for self-determination.</p>
+        <p class="book-meta">400 pages · Nation Books</p>
+        <p class="book-meta">recommended by Aaron Mounier</p>
+        <a class="chip" href="https://www.goodreads.com/book/show/22928891-war-against-all-puerto-ricans" target="_blank" rel="noopener">↗ goodreads</a>
+      </article>
 
-    <div class="book-card reveal">
-      <div class="book-meta">
-        <span class="book-badge">featured</span>
-        <span class="book-rating">4.26 · 18,772 ratings</span>
-      </div>
-      <div class="book-title">The Great Bridge</div>
-      <div class="book-author">David McCullough · 1972</div>
-      <div class="book-desc">Built to join the rapidly expanding cities of New York and Brooklyn, the Brooklyn Bridge was thought by many at the start to be an impossibility destined to fail if not from insurmountable technical problems then from political corruption. The narrative encompasses the engineering marvel's conception through completion between 1869 and 1883. Central figures include designer John Roebling and his son Washington, who served as chief engineer despite suffering debilitating illness. Washington's wife Emily became instrumental to the project's success. McCullough presents the bridge as representing American achievement during the Industrial Revolution, balancing engineering specifics with human drama, exploring how ordinary workers and extraordinary leaders collaborated to create an iconic structure that transformed metropolitan New York.</div>
-      <div class="book-details">608 pages · Simon &amp; Schuster</div>
-      <div class="book-rec">recommended by Jay Miner</div>
-      <div class="book-links">
-        <a class="book-link" href="https://www.goodreads.com/book/show/2369.The_Great_Bridge" target="_blank" rel="noopener">↗ goodreads</a>
-      </div>
+      <article class="book reveal">
+        <p class="book-meta"><span class="book-badge">featured</span> 4.26 · 18,772 ratings</p>
+        <h2>The Great Bridge</h2>
+        <p class="book-meta">David McCullough · 1972</p>
+        <p class="book-description">Built to join the rapidly expanding cities of New York and Brooklyn, the Brooklyn Bridge was thought by many at the start to be an impossibility destined to fail if not from insurmountable technical problems then from political corruption. The narrative encompasses the engineering marvel's conception through completion between 1869 and 1883. Central figures include designer John Roebling and his son Washington, who served as chief engineer despite suffering debilitating illness. Washington's wife Emily became instrumental to the project's success. McCullough presents the bridge as representing American achievement during the Industrial Revolution, balancing engineering specifics with human drama, exploring how ordinary workers and extraordinary leaders collaborated to create an iconic structure that transformed metropolitan New York.</p>
+        <p class="book-meta">608 pages · Simon &amp; Schuster</p>
+        <p class="book-meta">recommended by Jay Miner</p>
+        <a class="chip" href="https://www.goodreads.com/book/show/2369.The_Great_Bridge" target="_blank" rel="noopener">↗ goodreads</a>
+      </article>
     </div>
-
-  </div>
-
-  <script>
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-    });
-  }, { threshold: 0.06 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-  </script>
-
-  <script>
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') document.getElementById('nav-drawer').classList.remove('open');
-  });
-
-  fetch('nav.json').then(r => r.json()).then(links => {
-    const c = document.getElementById('drawer-nav-links');
-    if (!c) return;
-    links.forEach(link => {
-      if (link.label === 'Wholesale') {
-        const wrap = document.createElement('div');
-        wrap.className = 'drawer-dropdown';
-        wrap.innerHTML = `
-          <button class="drawer-dropdown-toggle">Wholesale <span class="dd-arrow">›</span></button>
-          <div class="drawer-dropdown-content">
-            <div class="dd-line" style="font-style:italic;">Coming soon!</div>
-            <div class="dd-line"><a href="tel:+17184841555">(718) 484-1555</a></div>
-          </div>`;
-        wrap.querySelector('.drawer-dropdown-toggle').onclick = () => wrap.classList.toggle('open');
-        c.appendChild(wrap);
-      } else {
-        const a = document.createElement('a');
-        a.className = 'drawer-link';
-        a.href = link.href;
-        a.textContent = link.label;
-        if (link.external) { a.target = '_blank'; a.rel = 'noopener'; }
-        c.appendChild(a);
-      }
-    });
-  }).catch(e => console.warn('nav.json:', e));
-  </script>
-
+  </main>
 </body>
 </html>

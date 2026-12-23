@@ -1,0 +1,8 @@
+@layer page {
+  .mailing-address {
+    margin-bottom: 14px;
+    font: var(--size-small) / 1.8 var(--mono);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+}

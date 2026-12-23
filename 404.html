@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Page not found · Covert Coffee</title>
+  <meta name="description" content="This page could not be found.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f0e8dc">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;1,300&amp;family=IM+Fell+French+Canon:ital@0;1&amp;family=JetBrains+Mono:wght@300;400&amp;display=swap">
+  <link rel="stylesheet" href="/css/base.css">
+  <script type="module" src="/js/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-logo" href="/"><img src="/logo.webp" alt="Covert Coffee" width="304" height="88"></a>
+    <div class="site-header-end">
+      <button class="menu-toggle" type="button" command="show-modal" commandfor="nav-drawer" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <dialog class="drawer" id="nav-drawer" closedby="any" aria-label="Navigation">
+    <div class="drawer-inner">
+      <button class="close-button" type="button" command="close" commandfor="nav-drawer">✕ close</button>
+      <p class="drawer-label">navigate</p>
+      <nav aria-label="Main">
+        <ul class="drawer-links" id="nav-links"></ul>
+      </nav>
+    </div>
+  </dialog>
+
+  <main class="page" id="main">
+    <div class="page-header">
+      <p class="kicker">404</p>
+      <h1>Nothing here</h1>
+      <p class="lede">That page doesn’t exist. Head back to the <a href="/">homepage</a>.</p>
+    </div>
+  </main>
+</body>
+</html>

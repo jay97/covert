@@ -1,2005 +1,343 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>History of 1643 Broadway — Covert Coffee, Bushwick Brooklyn</title>
-  <meta name="description" content="The history of 1643 Broadway in Bushwick, Brooklyn — from 1888 to Covert Coffee. Explore the building's story through Brooklyn Public Library archives.">
-  <meta name="robots" content="index, follow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>History of 1643 Broadway · Covert Coffee, Bushwick Brooklyn</title>
+  <meta name="description" content="The history of 1643 Broadway in Bushwick, Brooklyn, from 1888 to Covert Coffee. Explore the building's story through Brooklyn Public Library archives.">
   <link rel="canonical" href="https://www.covert.nyc/history.html">
-  <meta property="og:title" content="History — Covert Coffee">
-  <meta property="og:description" content="The history of 1643 Broadway in Bushwick, Brooklyn — from 1888 to Covert Coffee.">
-  <meta property="og:url" content="https://www.covert.nyc/history.html">
+  <meta name="robots" content="max-image-preview:large">
   <meta property="og:type" content="article">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23594A3C' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M17 8h1a4 4 0 0 1 0 8h-1'/><path d='M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z'/><line x1='6' y1='2' x2='6' y2='4'/><line x1='10' y1='2' x2='10' y2='4'/><line x1='14' y1='2' x2='14' y2='4'/></svg>">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:site_name" content="Covert Coffee">
+  <meta property="og:title" content="History · Covert Coffee">
+  <meta property="og:description" content="The history of 1643 Broadway in Bushwick, Brooklyn, from 1888 to Covert Coffee.">
+  <meta property="og:url" content="https://www.covert.nyc/history.html">
+  <meta property="og:image" content="https://www.covert.nyc/photos/homepage%20gallery/1.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="The Covert Coffee storefront on Broadway">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f0e8dc">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+French+Canon:ital@0;1&family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --cream:    #F2E4BB;
-      --tan:      #D9C2A7;
-      --blush:    #F2E2CE;
-      --linen:    #F2ECE4;
-      --espresso: #594A3C;
-      --ink:      #2a211a;
-      --mono:     "JetBrains Mono", "Courier New", monospace;
-      --paper:    #e8e0d0;
-      --newsprint:#d4cbbf;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html {
-      background: var(--linen);
-      color: var(--ink);
-      font-family: "IM Fell French Canon", serif;
-      font-size: 17px;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
-
-    body::before {
-      content: '';
-      position: fixed; inset: 0;
-      pointer-events: none;
-      z-index: 1000;
-      opacity: 0.046;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
-      background-size: 180px;
-    }
-
-    /* ── NAV ── */
-    nav {
-      position: relative;
-      top: 0; left: 0; right: 0;
-      z-index: 800;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 28px;
-      height: 56px;
-      background: var(--linen);
-      border-bottom: 1px solid rgba(89,74,60,0.1);
-      gap: 16px;
-    }
-    .nav-logo img { height: 22px; width: auto; display: block; opacity: 0.82; flex-shrink: 0; }
-    .nav-right { display: flex; align-items: center; gap: 14px; }
-
-    /* hamburger */
-    .hamburger {
-      background: none;
-      border: 1px solid rgba(92,74,56,0.18);
-      border-radius: 2px;
-      padding: 7px 9px;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      -webkit-tap-highlight-color: transparent;
-      transition: border-color 0.2s;
-    }
-    .hamburger:hover { border-color: rgba(92,74,56,0.4); }
-    .hamburger span {
-      display: block; width: 16px; height: 1.5px;
-      background: var(--espresso); opacity: 0.5; border-radius: 1px;
-    }
-
-    /* drawer */
-    .nav-drawer {
-      display: none;
-      position: fixed; inset: 0;
-      z-index: 9500;
-      background: rgba(43,31,21,0.88);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-    }
-    .nav-drawer.open { display: flex; animation: fadeIn 0.2s ease both; }
-    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-    .nav-drawer-inner {
-      margin-left: auto;
-      width: 280px; max-width: 85vw; height: 100%;
-      background: var(--linen);
-      padding: 28px 24px;
-      overflow-y: auto;
-      display: flex; flex-direction: column; gap: 0;
-      animation: slideIn 0.25s ease both;
-    }
-    @keyframes slideIn { from { transform: translateX(100%); } to { transform: translateX(0); } }
-    .drawer-close {
-      align-self: flex-end;
-      background: none;
-      border: 1px solid rgba(92,74,56,0.18);
-      border-radius: 2px;
-      font-family: var(--mono);
-      font-size: 0.62rem;
-      color: var(--espresso);
-      opacity: 0.5;
-      cursor: pointer;
-      padding: 6px 10px;
-      margin-bottom: 28px;
-      -webkit-tap-highlight-color: transparent;
-      transition: opacity 0.15s;
-    }
-    .drawer-close:hover { opacity: 0.9; }
-    .drawer-section-label {
-      font-family: var(--mono);
-      font-size: 0.48rem;
-      letter-spacing: 0.14em;
-      color: var(--espresso);
-      opacity: 0.28;
-      text-transform: uppercase;
-      margin: 20px 0 10px;
-    }
-    .drawer-section-label:first-of-type { margin-top: 0; }
-    .drawer-link {
-      display: block;
-      font-family: "IM Fell French Canon", serif;
-      font-size: 1.1rem;
-      color: var(--espresso);
-      text-decoration: none;
-      padding: 10px 0;
-      border-bottom: 1px solid rgba(92,74,56,0.07);
-      transition: opacity 0.15s;
-      opacity: 0.78;
-    }
-    .drawer-link:hover { opacity: 1; }
-    .drawer-link:last-child { border-bottom: none; }
-
-    /* wholesale dropdown in drawer */
-    .drawer-dropdown { border-bottom: 1px solid rgba(92,74,56,0.07); }
-    .drawer-dropdown-toggle {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      width: 100%;
-      background: none;
-      border: none;
-      font-family: "IM Fell French Canon", serif;
-      font-size: 1.1rem;
-      color: var(--espresso);
-      text-align: left;
-      padding: 10px 0;
-      cursor: pointer;
-      opacity: 0.78;
-      transition: opacity 0.15s;
-    }
-    .drawer-dropdown-toggle:hover { opacity: 1; }
-    .drawer-dropdown-toggle .dd-arrow {
-      font-size: 0.7rem;
-      opacity: 0.4;
-      transition: transform 0.25s ease;
-    }
-    .drawer-dropdown.open .dd-arrow { transform: rotate(90deg); }
-    .drawer-dropdown-content {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.3s ease, padding 0.3s ease;
-      padding: 0 0 0 4px;
-    }
-    .drawer-dropdown.open .drawer-dropdown-content {
-      max-height: 120px;
-      padding: 0 0 12px 4px;
-    }
-    .drawer-dropdown-content .dd-line {
-      font-family: "Averia Serif Libre", serif;
-      font-weight: 300;
-      font-size: 0.88rem;
-      color: var(--espresso);
-      opacity: 0.55;
-      line-height: 1.6;
-    }
-    .drawer-dropdown-content .dd-line a {
-      color: var(--espresso);
-      text-decoration: none;
-      border-bottom: 1px dotted rgba(92,74,56,0.25);
-    }
-    .drawer-dropdown-content .dd-line a:hover { opacity: 1; }
-
-    /* ── PAGE HEADER ── */
-    .page-header {
-      padding: 60px 28px 50px;
-      max-width: 760px;
-      margin: 0 auto;
-      text-align: center;
-    }
-    .page-header .mono-label {
-      font-family: var(--mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.14em;
-      color: var(--espresso);
-      opacity: 0.5;
-      text-transform: uppercase;
-      margin-bottom: 14px;
-    }
-    .page-header h1 {
-      font-size: clamp(2.4rem, 6vw, 4rem);
-      font-weight: 400;
-      line-height: 1.1;
-      color: var(--ink);
-      letter-spacing: -0.01em;
-    }
-    .page-header .subtitle {
-      margin-top: 16px;
-      font-family: var(--mono);
-      font-size: 0.7rem;
-      color: var(--espresso);
-      opacity: 0.45;
-      letter-spacing: 0.06em;
-    }
-
-    /* ── DIVIDER RULE ── */
-    .section-rule {
-      width: 100%;
-      max-width: 760px;
-      margin: 0 auto 60px;
-      border: none;
-      border-top: 1px solid rgba(89,74,60,0.15);
-    }
-
-    /* ── SECTION LABELS ── */
-    .section-label {
-      display: block;
-      max-width: 760px;
-      margin: 0 auto 22px;
-      padding: 0 28px;
-      font-family: var(--mono);
-      font-size: 0.58rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--espresso);
-      opacity: 0.4;
-    }
-
-    /* ═══════════════════════════════════════════════
-       § 1  REDDIT + FACEBOOK — vintage artifact style
-       Feels like a screenshot printed on newsprint,
-       then scanned back in. Degraded, found, real.
-    ═══════════════════════════════════════════════ */
-    .social-docs {
-      max-width: 420px;
-      margin: 0 auto 80px;
-      padding: 0 28px;
-      display: flex;
-      flex-direction: column;
-      gap: 32px;
-    }
-
-    /* shared artifact wrapper — slight rotation, worn edges */
-    .social-artifact {
-      position: relative;
-      /* subtle degradation — faded printout feel */
-      filter: contrast(0.9) brightness(1.01) saturate(0.72);
-    }
-    /* grain overlay — multiply works great on light backgrounds */
-    .social-artifact::after {
-      content: '';
-      position: absolute; inset: 0;
-      pointer-events: none;
-      z-index: 10;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
-      background-size: 140px;
-      opacity: 0.12;
-      mix-blend-mode: multiply;
-    }
-    /* artifact caption below each card */
-    .artifact-caption {
-      margin-top: 8px;
-      font-family: var(--mono);
-      font-size: 0.54rem;
-      letter-spacing: 0.1em;
-      color: var(--espresso);
-      opacity: 0.38;
-      text-align: center;
-      text-transform: uppercase;
-    }
-
-    /* ── Reddit comment — old light theme (2015 era) ── */
-    .reddit-card {
-      background: #f6f7f8;
-      border-radius: 2px;
-      padding: 0;
-      font-family: "Courier New", Courier, monospace;
-      border: 1px solid #c6c6c6;
-    }
-    .reddit-header {
-      display: flex;
-      align-items: flex-start;
-      gap: 6px;
-      padding: 7px 8px 0;
-    }
-    .reddit-vote-col {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 1px;
-      min-width: 24px;
-      padding-top: 2px;
-    }
-    .reddit-vote-col .reddit-vote-btn {
-      width: 12px; height: 12px;
-      display: flex; align-items: center; justify-content: center;
-      cursor: default;
-    }
-    .reddit-vote-col .reddit-vote-btn.up { color: #c0392b; }
-    .reddit-vote-col .reddit-vote-btn.down { color: #7685a0; }
-    .reddit-vote-col .reddit-vote-count {
-      font-size: 0.6rem;
-      font-weight: 700;
-      color: #c0392b;
-      line-height: 1;
-    }
-    .reddit-avatar {
-      width: 26px; height: 26px;
-      border-radius: 50%;
-      background: #ff4500;
-      display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0;
-      overflow: hidden;
-    }
-    .reddit-avatar svg { width: 26px; height: 26px; }
-    .reddit-comment-main { flex: 1; min-width: 0; }
-    .reddit-meta {
-      display: flex;
-      align-items: baseline;
-      gap: 4px;
-      flex-wrap: wrap;
-      margin-bottom: 4px;
-    }
-    .reddit-username {
-      font-size: 0.68rem;
-      font-weight: 700;
-      color: #0079d3;
-      letter-spacing: 0;
-    }
-    .reddit-timestamp {
-      font-size: 0.6rem;
-      color: #999;
-    }
-    .reddit-body {
-      font-size: 0.72rem;
-      line-height: 1.55;
-      color: #222;
-      margin-bottom: 5px;
-      letter-spacing: 0;
-    }
-    .reddit-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      padding: 3px 0 7px;
-    }
-    .reddit-vote { display: none; } /* votes moved to left col */
-    .reddit-action-btn {
-      display: flex; align-items: center; gap: 3px;
-      color: #888;
-      font-size: 0.58rem;
-      font-weight: 700;
-      cursor: default;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-    }
-    .reddit-action-btn svg { stroke: #888; }
-
-    /* ── Facebook post — 2015 light theme ── */
-    .fb-card {
-      background: #fff;
-      border-radius: 3px;
-      overflow: hidden;
-      font-family: "Courier New", Courier, monospace;
-      border: 1px solid #dddfe2;
-      box-shadow: 0 1px 2px rgba(0,0,0,0.1);
-    }
-    .fb-post-header {
-      padding: 9px 10px 6px;
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 8px;
-    }
-    .fb-post-left {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-    }
-    .fb-avatar {
-      width: 32px; height: 32px;
-      border-radius: 50%;
-      background: #dde8f5;
-      overflow: hidden;
-      flex-shrink: 0;
-      display: flex; align-items: center; justify-content: center;
-      border: 1px solid #c8d4e8;
-    }
-    .fb-avatar-initials {
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: #3b5998;
-      font-family: "Courier New", Courier, monospace;
-    }
-    .fb-name-block { display: flex; flex-direction: column; gap: 1px; }
-    .fb-name {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: #3b5998;
-      letter-spacing: 0;
-    }
-    .fb-meta {
-      font-size: 0.57rem;
-      color: #90949c;
-      display: flex;
-      align-items: center;
-      gap: 3px;
-    }
-    .fb-meta svg { width: 9px; height: 9px; fill: #90949c; }
-    .fb-dots {
-      color: #bec2c9;
-      font-size: 0.9rem;
-      line-height: 1;
-      padding: 1px 3px;
-      cursor: default;
-      letter-spacing: 0.08em;
-    }
-    .fb-post-text {
-      padding: 0 10px 10px;
-      font-size: 0.74rem;
-      line-height: 1.55;
-      color: #1d2129;
-    }
-    .fb-reactions-bar {
-      padding: 5px 10px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 1px solid #e5e5e5;
-      border-bottom: 1px solid #e5e5e5;
-    }
-    .fb-reaction-count {
-      font-size: 0.6rem;
-      color: #90949c;
-      display: flex;
-      align-items: center;
-      gap: 3px;
-    }
-    .fb-reaction-icons {
-      display: flex;
-      margin-right: 2px;
-    }
-    .fb-reaction-icon {
-      width: 12px; height: 12px;
-      border-radius: 50%;
-      border: 1.5px solid #fff;
-      margin-right: -2px;
-      font-size: 0.48rem;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .fb-reaction-icon.like { background: #4267b2; }
-    .fb-reaction-icon.love { background: #e0284f; }
-    .fb-action-row {
-      display: flex;
-      padding: 1px 4px;
-    }
-    .fb-action {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      padding: 5px 3px;
-      font-size: 0.6rem;
-      font-weight: 700;
-      color: #90949c;
-      cursor: default;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      border-right: 1px solid #e5e5e5;
-    }
-    .fb-action:last-child { border-right: none; }
-    .fb-action svg { width: 11px; height: 11px; stroke: #90949c; fill: none; stroke-width: 2; }
-    .fb-post-text.small { font-size: 0.62rem; line-height: 1.5; }
-
-    /* ── Instagram post card ── */
-    .ig-card {
-      background: #fff;
-      border-radius: 3px;
-      overflow: hidden;
-      font-family: "Courier New", Courier, monospace;
-      border: 1px solid #dbdbdb;
-    }
-    .ig-header {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px;
-    }
-    .ig-avatar {
-      width: 28px; height: 28px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af, #515bd4);
-      display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0;
-    }
-    .ig-avatar-inner {
-      width: 24px; height: 24px;
-      border-radius: 50%;
-      background: #fff;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 0.5rem;
-      font-weight: 700;
-      color: #262626;
-    }
-    .ig-username {
-      font-size: 0.68rem;
-      font-weight: 700;
-      color: #262626;
-      letter-spacing: 0;
-    }
-    .ig-image {
-      width: 100%;
-      height: auto;
-      display: block;
-      background: #efefef;
-    }
-    .ig-actions {
-      display: flex;
-      gap: 12px;
-      padding: 8px 10px 4px;
-    }
-    .ig-action-icon {
-      width: 20px; height: 20px;
-      cursor: default;
-    }
-    .ig-action-icon svg { width: 100%; height: 100%; fill: none; stroke: #262626; stroke-width: 1.8; }
-    .ig-caption {
-      padding: 0 10px 8px;
-      font-size: 0.62rem;
-      line-height: 1.5;
-      color: #262626;
-    }
-    .ig-caption strong { font-weight: 700; }
-    .ig-comments {
-      padding: 0 10px 10px;
-      font-size: 0.58rem;
-      line-height: 1.6;
-      color: #262626;
-    }
-    .ig-comment {
-      margin-bottom: 4px;
-    }
-    .ig-comment strong { font-weight: 700; }
-    .ig-comment-meta {
-      font-size: 0.5rem;
-      color: #8e8e8e;
-      margin-left: 2px;
-    }
-    .ig-likes {
-      padding: 4px 10px 2px;
-      font-size: 0.62rem;
-      font-weight: 700;
-      color: #262626;
-    }
-    .ig-timestamp {
-      padding: 0 10px 8px;
-      font-size: 0.48rem;
-      color: #8e8e8e;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    /* ── Patch article card ── */
-    .patch-card {
-      background: #fff;
-      border-radius: 2px;
-      overflow: hidden;
-      font-family: "Courier New", Courier, monospace;
-      border: 1px solid #ddd;
-    }
-    .patch-header {
-      background: #1a7a2e;
-      padding: 6px 10px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .patch-logo {
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: #fff;
-      letter-spacing: 0.02em;
-    }
-    .patch-location {
-      font-size: 0.5rem;
-      color: rgba(255,255,255,0.7);
-    }
-    .patch-body {
-      padding: 12px 10px;
-    }
-    .patch-headline {
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: #1a1a1a;
-      line-height: 1.35;
-      margin-bottom: 6px;
-    }
-    .patch-meta {
-      font-size: 0.5rem;
-      color: #888;
-      margin-bottom: 8px;
-    }
-    .patch-text {
-      font-size: 0.58rem;
-      line-height: 1.55;
-      color: #333;
-    }
-
-    /* ── Timeline connector ── */
-    .timeline-gap {
-      text-align: center;
-      padding: 10px 0;
-      font-family: var(--mono);
-      font-size: 0.52rem;
-      letter-spacing: 0.12em;
-      color: var(--espresso);
-      opacity: 0.3;
-    }
-
-    /* ═══════════════════════════════════════════════
-       § 2  EARLY DAYS PHOTO GALLERY
-    ═══════════════════════════════════════════════ */
-    .early-days {
-      max-width: 760px;
-      margin: 0 auto 80px;
-      padding: 0 28px;
-    }
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-      gap: 10px;
-    }
-    .gallery-cell {
-      aspect-ratio: 1;
-      overflow: hidden;
-      border-radius: 2px;
-      background: var(--tan);
-      position: relative;
-      cursor: pointer;
-    }
-    .gallery-cell::after {
-      content: '';
-      position: absolute; inset: 0;
-      background:
-        radial-gradient(ellipse at center, transparent 55%, rgba(43,22,8,0.45) 100%);
-      pointer-events: none;
-      z-index: 1;
-    }
-    .gallery-cell img {
-      width: 100%; height: 100%;
-      object-fit: cover;
-      display: block;
-      filter: sepia(0.35) contrast(0.92) brightness(0.98);
-      transition: transform 0.5s ease, filter 0.4s ease;
-    }
-    .gallery-cell:hover img {
-      transform: scale(1.04);
-      filter: sepia(0.15) contrast(0.95) brightness(1.0);
-    }
-    /* Lightbox */
-    .lightbox {
-      display: none;
-      position: fixed; inset: 0; z-index: 9999;
-      background: rgba(20,12,8,0.92);
-      align-items: center; justify-content: center;
-      padding: 24px;
-    }
-    .lightbox.open { display: flex; }
-    .lightbox img {
-      max-width: min(90vw, 900px);
-      max-height: 85vh;
-      object-fit: contain;
-      border-radius: 2px;
-    }
-    .lightbox-close {
-      position: absolute; top: 20px; right: 24px;
-      background: none; border: none; cursor: pointer;
-      color: rgba(255,255,255,0.6);
-      font-family: var(--mono);
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-    }
-    .lightbox-nav {
-      position: absolute;
-      top: 50%; transform: translateY(-50%);
-      background: none; border: none; cursor: pointer;
-      color: rgba(255,255,255,0.5);
-      font-size: 1.8rem;
-      padding: 12px;
-      transition: color 0.2s;
-    }
-    .lightbox-nav:hover { color: white; }
-    .lightbox-prev { left: 16px; }
-    .lightbox-next { right: 16px; }
-
-    /* ═══════════════════════════════════════════════
-       § 3  BEFORE / AFTER SLIDER
-    ═══════════════════════════════════════════════ */
-    .before-after {
-      max-width: 760px;
-      margin: 0 auto 80px;
-      padding: 0 28px;
-    }
-    .ba-wrap {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 3/4;
-      overflow: hidden;
-      border-radius: 3px;
-      user-select: none;
-      touch-action: none;
-      cursor: col-resize;
-      background: #222;
-    }
-    .ba-img {
-      position: absolute; inset: 0;
-      width: 100%; height: 100%;
-      object-fit: cover;
-      display: block;
-      pointer-events: none;
-    }
-    .ba-img.ba-before { z-index: 2; clip-path: inset(0 50% 0 0); }
-    .ba-img.ba-after  { z-index: 1; }
-    .ba-divider {
-      position: absolute;
-      top: 0; bottom: 0;
-      left: 50%;
-      width: 2px;
-      background: white;
-      z-index: 5;
-      transform: translateX(-50%);
-      pointer-events: none;
-    }
-    .ba-handle {
-      position: absolute;
-      top: 50%; left: 50%;
-      transform: translate(-50%, -50%);
-      width: 42px; height: 42px;
-      background: white;
-      border-radius: 50%;
-      z-index: 6;
-      display: flex; align-items: center; justify-content: center;
-      pointer-events: none;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.4);
-    }
-    .ba-handle svg {
-      width: 22px; height: 22px;
-      fill: none; stroke: #594A3C; stroke-width: 2;
-    }
-    .ba-labels {
-      display: flex; justify-content: space-between;
-      margin-top: 10px;
-    }
-    .ba-label {
-      font-family: var(--mono);
-      font-size: 0.62rem;
-      color: var(--espresso);
-      opacity: 0.55;
-      letter-spacing: 0.08em;
-    }
-
-    /* ═══════════════════════════════════════════════
-       § 4  BUILDING HISTORY — OLD BOOK / NEWSPAPER
-    ═══════════════════════════════════════════════ */
-    .newspaper {
-      max-width: 760px;
-      margin: 0 auto 80px;
-      padding: 0 28px;
-    }
-    .newspaper-inner {
-      background: var(--paper);
-      border: 1px solid rgba(89,74,60,0.2);
-      border-radius: 2px;
-      padding: 40px 44px;
-      position: relative;
-      /* aged texture */
-      background-image:
-        url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E"),
-        linear-gradient(to bottom, #ede5d4, #e4dcc9);
-      background-blend-mode: multiply, normal;
-      background-size: 160px, auto;
-    }
-    .newspaper-inner::before {
-      content: '';
-      position: absolute; inset: 8px;
-      border: 1px solid rgba(89,74,60,0.12);
-      pointer-events: none;
-    }
-    .newspaper-flag {
-      text-align: center;
-      border-bottom: 3px double rgba(89,74,60,0.45);
-      padding-bottom: 14px;
-      margin-bottom: 8px;
-    }
-    .newspaper-flag .flag-title {
-      font-family: "IM Fell French Canon", serif;
-      font-size: clamp(1.6rem, 4vw, 2.6rem);
-      font-weight: 400;
-      letter-spacing: 0.05em;
-      color: var(--ink);
-      line-height: 1.15;
-    }
-    .newspaper-flag .flag-sub {
-      font-family: var(--mono);
-      font-size: 0.58rem;
-      letter-spacing: 0.12em;
-      color: var(--espresso);
-      opacity: 0.55;
-      margin-top: 4px;
-    }
-    .newspaper-dateline {
-      display: flex;
-      justify-content: space-between;
-      font-family: var(--mono);
-      font-size: 0.55rem;
-      color: var(--espresso);
-      opacity: 0.5;
-      letter-spacing: 0.08em;
-      border-bottom: 1px solid rgba(89,74,60,0.25);
-      padding: 6px 0 8px;
-      margin-bottom: 22px;
-    }
-    .newspaper-cols {
-      column-count: 2;
-      column-gap: 28px;
-      column-rule: 1px solid rgba(89,74,60,0.18);
-    }
-    @media (max-width: 560px) { .newspaper-cols { column-count: 1; } }
-    .newspaper-col-head {
-      font-family: "IM Fell French Canon", serif;
-      font-size: 1.1rem;
-      font-weight: 400;
-      letter-spacing: 0.02em;
-      border-top: 2px solid rgba(89,74,60,0.4);
-      border-bottom: 1px solid rgba(89,74,60,0.25);
-      padding: 6px 0 5px;
-      margin-bottom: 12px;
-      break-after: avoid;
-    }
-    .newspaper-cols p {
-      font-family: "IM Fell French Canon", serif;
-      font-size: 0.82rem;
-      line-height: 1.62;
-      color: var(--ink);
-      margin-bottom: 10px;
-      text-align: justify;
-      hyphens: auto;
-    }
-    .newspaper-cols .citation {
-      font-family: var(--mono);
-      font-size: 0.56rem;
-      color: var(--espresso);
-      opacity: 0.6;
-      letter-spacing: 0.04em;
-      margin-top: -6px;
-      margin-bottom: 12px;
-      display: block;
-    }
-    .newspaper-cols blockquote {
-      border-left: 2px solid rgba(89,74,60,0.35);
-      padding: 2px 0 2px 10px;
-      margin: 12px 0;
-    }
-    .newspaper-cols blockquote p {
-      font-style: italic;
-      font-size: 0.78rem;
-    }
-    .newspaper-head-break {
-      column-span: all;
-      border-top: 2px solid rgba(89,74,60,0.45);
-      border-bottom: 1px solid rgba(89,74,60,0.2);
-      text-align: center;
-      padding: 8px 0;
-      margin: 20px 0 18px;
-      font-family: "IM Fell French Canon", serif;
-      font-size: 1.0rem;
-      letter-spacing: 0.06em;
-      color: var(--ink);
-    }
-    .newspaper-pull {
-      column-span: all;
-      border-top: 1px solid rgba(89,74,60,0.3);
-      border-bottom: 1px solid rgba(89,74,60,0.3);
-      text-align: center;
-      padding: 16px 20px;
-      margin: 18px 0;
-      font-family: "IM Fell French Canon", serif;
-      font-size: 1.05rem;
-      font-style: italic;
-      color: var(--ink);
-      opacity: 0.75;
-    }
-    .newspaper-sub-head {
-      font-family: "IM Fell French Canon", serif;
-      font-size: 0.9rem;
-      font-weight: 400;
-      letter-spacing: 0.04em;
-      border-bottom: 1px solid rgba(89,74,60,0.22);
-      padding-bottom: 4px;
-      margin-bottom: 9px;
-      break-after: avoid;
-    }
-
-    /* ═══════════════════════════════════════════════
-       § 5  NEWSPAPER CLIPPINGS GALLERY
-    ═══════════════════════════════════════════════ */
-    .clippings-section {
-      max-width: 1100px;
-      margin: 0 auto 100px;
-      padding: 0 28px;
-    }
-    .clippings-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 20px;
-    }
-    .clipping-card {
-      background: var(--newsprint);
-      border: 1px solid rgba(89,74,60,0.18);
-      border-radius: 2px;
-      overflow: hidden;
-      cursor: pointer;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-      position: relative;
-    }
-    .clipping-card::after {
-      content: '';
-      position: absolute; inset: 0;
-      background: url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.4'/%3E%3C/svg%3E");
-      background-size: 100px;
-      opacity: 0.18;
-      pointer-events: none;
-      mix-blend-mode: multiply;
-    }
-    .clipping-card:hover {
-      transform: translateY(-2px) rotate(0.3deg);
-      box-shadow: 0 8px 28px rgba(43,22,8,0.18);
-    }
-    .clipping-img-wrap {
-      width: 100%;
-      aspect-ratio: 3/4;
-      overflow: hidden;
-    }
-    .clipping-img-wrap img {
-      width: 100%; height: 100%;
-      object-fit: cover;
-      display: block;
-      filter: sepia(0.5) contrast(0.9) brightness(0.97);
-      transition: filter 0.3s ease;
-    }
-    .clipping-card:hover .clipping-img-wrap img {
-      filter: sepia(0.2) contrast(0.95) brightness(1.0);
-    }
-    .clipping-caption {
-      padding: 8px 10px 10px;
-      font-family: var(--mono);
-      font-size: 0.56rem;
-      letter-spacing: 0.04em;
-      color: var(--espresso);
-      opacity: 0.65;
-      line-height: 1.4;
-    }
-
-    /* ═══════════════════════════════════════════════
-       § MAPS GALLERY — small thumbnails
-    ═══════════════════════════════════════════════ */
-    .maps-section {
-      max-width: 1100px;
-      margin: 0 auto 100px;
-      padding: 0 28px;
-    }
-    .maps-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-      gap: 12px;
-    }
-    .map-card {
-      background: var(--newsprint);
-      border: 1px solid rgba(89,74,60,0.18);
-      border-radius: 2px;
-      overflow: hidden;
-      cursor: pointer;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-      position: relative;
-    }
-    .map-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(43,22,8,0.16);
-    }
-    .map-img-wrap {
-      width: 100%;
-      aspect-ratio: 1;
-      overflow: hidden;
-    }
-    .map-img-wrap img {
-      width: 100%; height: 100%;
-      object-fit: cover;
-      display: block;
-      filter: sepia(0.4) contrast(0.9) brightness(0.97);
-      transition: filter 0.3s ease;
-    }
-    .map-card:hover .map-img-wrap img {
-      filter: sepia(0.15) contrast(0.95) brightness(1.0);
-    }
-    .map-caption {
-      padding: 5px 7px 6px;
-      font-family: var(--mono);
-      font-size: 0.48rem;
-      letter-spacing: 0.04em;
-      color: var(--espresso);
-      opacity: 0.55;
-      line-height: 1.3;
-    }
-
-    /* ── REVEAL animation ── */
-    .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: none;
-    }
-
-    /* ── Footer ── */
-    footer {
-      border-top: 1px solid rgba(89,74,60,0.1);
-      padding: 32px 28px;
-      text-align: center;
-      font-family: var(--mono);
-      font-size: 0.58rem;
-      color: var(--espresso);
-      opacity: 0.4;
-      letter-spacing: 0.06em;
-    }
-
-    /* ── Read more button ── */
-    .read-more-btn {
-      display: block;
-      margin: 20px auto 0;
-      background: none;
-      border: 1px solid rgba(89,74,60,0.25);
-      border-radius: 2px;
-      font-family: var(--mono);
-      font-size: 0.58rem;
-      letter-spacing: 0.06em;
-      color: var(--espresso);
-      padding: 8px 20px;
-      cursor: pointer;
-      opacity: 0.6;
-      transition: opacity 0.15s, border-color 0.15s;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .read-more-btn:hover { opacity: 1; border-color: rgba(89,74,60,0.5); }
-
-    /* ── History lightbox ── */
-    .history-lightbox {
-      display: none;
-      position: fixed; inset: 0;
-      z-index: 9600;
-      background: rgba(43,31,21,0.92);
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
-      overflow-y: auto;
-    }
-    .history-lightbox.open { display: block; }
-    .history-lightbox-inner {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 40px 28px 80px;
-    }
-    .history-lightbox-close {
-      position: sticky;
-      top: 16px;
-      float: right;
-      background: var(--linen);
-      border: 1px solid rgba(92,74,56,0.18);
-      border-radius: 2px;
-      font-family: var(--mono);
-      font-size: 0.62rem;
-      color: var(--espresso);
-      padding: 6px 12px;
-      cursor: pointer;
-      z-index: 10;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .history-lightbox-close:hover { background: var(--tan); }
-    .history-lightbox-content {
-      background: var(--linen);
-      border-radius: 3px;
-      padding: 40px 32px;
-    }
-    .history-lightbox-content p {
-      font-family: "Averia Serif Libre", serif;
-      font-weight: 300;
-      font-size: 0.95rem;
-      line-height: 1.85;
-      color: var(--ink);
-      margin-bottom: 16px;
-    }
-    .history-lightbox-content blockquote {
-      border-left: 2px solid var(--tan);
-      padding-left: 16px;
-      margin: 16px 0;
-      font-style: italic;
-    }
-    .history-lightbox-content blockquote p {
-      opacity: 0.85;
-    }
-    .history-lightbox-content .citation {
-      display: block;
-      font-family: var(--mono);
-      font-size: 0.5rem;
-      letter-spacing: 0.04em;
-      color: var(--espresso);
-      opacity: 0.35;
-      margin-bottom: 20px;
-    }
-    .history-lightbox-content .newspaper-col-head,
-    .history-lightbox-content .newspaper-sub-head {
-      font-family: "IM Fell French Canon", serif;
-      font-style: italic;
-      font-weight: 400;
-      color: var(--espresso);
-      margin: 28px 0 14px;
-    }
-    .history-lightbox-content .newspaper-col-head { font-size: 1.3rem; }
-    .history-lightbox-content .newspaper-sub-head { font-size: 1.1rem; }
-    .history-lightbox-content .newspaper-head-break {
-      font-family: "IM Fell French Canon", serif;
-      font-size: 1.2rem;
-      font-style: italic;
-      color: var(--espresso);
-      text-align: center;
-      padding: 24px 0;
-      border-top: 1px solid rgba(89,74,60,0.15);
-      border-bottom: 1px solid rgba(89,74,60,0.15);
-      margin: 28px 0;
-    }
-    .history-lightbox-content .newspaper-pull {
-      font-family: "IM Fell French Canon", serif;
-      font-size: 1.15rem;
-      font-style: italic;
-      color: var(--espresso);
-      text-align: center;
-      padding: 20px 0;
-      opacity: 0.7;
-      margin: 20px 0;
-    }
-
-    @media (max-width: 600px) {
-      .history-lightbox-inner { padding: 20px 16px 60px; }
-      .history-lightbox-content { padding: 28px 20px; }
-    }
-
-    @media (max-width: 600px) {
-      .newspaper-inner { padding: 28px 20px; }
-      .fb-post-text { font-size: 0.87rem; }
-      .clippings-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
-      .gallery-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
-    }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;1,300&amp;family=IM+Fell+French+Canon:ital@0;1&amp;family=JetBrains+Mono:wght@300;400&amp;display=swap">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/history.css">
+  <script type="module" src="/js/site.js"></script>
+  <script type="module" src="/js/history.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
-    <button class="lightbox-close" id="lb-close">ESC / CLOSE</button>
-    <button class="lightbox-nav lightbox-prev" id="lb-prev">&#8592;</button>
-    <img id="lb-img" src="" alt="">
-    <button class="lightbox-nav lightbox-next" id="lb-next">&#8594;</button>
-  </div>
-
-  <nav>
-    <a class="nav-logo" href="index.html">
-      <img src="logo.png" alt="Covert Coffee">
-    </a>
-    <div class="nav-right">
-      <button class="hamburger" onclick="document.getElementById('nav-drawer').classList.add('open')" aria-label="Menu">
+  <header class="site-header">
+    <a class="site-logo" href="/"><img src="/logo.webp" alt="Covert Coffee" width="304" height="88"></a>
+    <div class="site-header-end">
+      <button class="menu-toggle" type="button" command="show-modal" commandfor="nav-drawer" aria-label="Open navigation">
         <span></span><span></span><span></span>
       </button>
     </div>
-  </nav>
+  </header>
 
-  <div class="nav-drawer" id="nav-drawer" onclick="if(event.target===this)this.classList.remove('open')">
-    <div class="nav-drawer-inner">
-      <button class="drawer-close" onclick="document.getElementById('nav-drawer').classList.remove('open')">✕ close</button>
-
-      <div class="drawer-section-label">navigate</div>
-      <div id="drawer-nav-links"></div>
+  <dialog class="drawer" id="nav-drawer" closedby="any" aria-label="Navigation">
+    <div class="drawer-inner">
+      <button class="close-button" type="button" command="close" commandfor="nav-drawer">✕ close</button>
+      <p class="drawer-label">navigate</p>
+      <nav aria-label="Main">
+        <ul class="drawer-links" id="nav-links"></ul>
+      </nav>
     </div>
-  </div>
+  </dialog>
 
-  <div class="page-header reveal">
-    <p class="mono-label">1643 broadway · bushwick, brooklyn · est. 1888</p>
-    <h1>History</h1>
-    <p class="subtitle">1643 broadway · est. 1888</p>
-  </div>
+  <svg hidden>
+    <symbol id="icon-like" viewBox="0 0 24 24"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></symbol>
+    <symbol id="icon-comment" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+    <symbol id="icon-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+  </svg>
 
-  <div class="before-after reveal">
-    <div class="ba-wrap" id="ba-wrap">
-      <img class="ba-img ba-before" src="photos/history/1940crop.webp" alt="1643 Broadway, circa 1940">
-      <img class="ba-img ba-after"  src="photos/history/2024crop.webp" alt="1643 Broadway, 2024">
-      <div class="ba-divider" id="ba-divider"></div>
-      <div class="ba-handle" id="ba-handle">
-        <svg viewBox="0 0 24 24"><path d="M8 12H4M4 12L7 9M4 12L7 15M16 12h4M20 12L17 9M20 12L17 15" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
+  <main class="page history" id="main">
+    <div class="page-header">
+      <p class="kicker">1643 broadway · bushwick, brooklyn · est. 1888</p>
+      <h1>History</h1>
     </div>
-    <div class="ba-labels">
-      <span class="ba-label">← 1940</span>
-      <span class="ba-label">drag to compare</span>
-      <span class="ba-label">2024 →</span>
+
+    <div class="compare" id="compare">
+      <img src="/photos/history/2024crop.webp" alt="1643 Broadway, 2024" width="1200" height="1600" fetchpriority="high">
+      <img src="/photos/history/1940crop.webp" alt="1643 Broadway, circa 1940" width="1200" height="1600" fetchpriority="high">
+      <div class="compare-handle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12H4l3-3m-3 3 3 3M16 12h4l-3-3m3 3-3 3"/></svg></div>
+      <input class="sr-only" type="range" min="2" max="98" value="50" aria-label="Compare 1940 with 2024">
     </div>
-  </div>
+    <div class="compare-labels" aria-hidden="true"><span>← 1940</span><span>drag to compare</span><span>2024 →</span></div>
 
-  <hr class="section-rule">
-
-  <!-- ══════════════════════════════════════════════════════
-       § 1  TIMELINE
-  ══════════════════════════════════════════════════════ -->
-  <span class="section-label reveal">§ i — timeline</span>
-
-  <div class="social-docs reveal">
-
-    <!-- ── REDDIT COMMENT — hafabes, ~9y ago ── -->
-    <div class="social-artifact">
-    <div class="reddit-card">
-      <div class="reddit-header">
-        <div class="reddit-vote-col">
-          <div class="reddit-vote-btn up">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l8 8H4z"/></svg>
-          </div>
-          <span class="reddit-vote-count">6</span>
-          <div class="reddit-vote-btn down">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20l-8-8h16z"/></svg>
-          </div>
-        </div>
-        <div class="reddit-avatar">
-          <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="20" cy="20" r="20" fill="#ff4500"/>
-            <line x1="23" y1="11" x2="27" y2="6" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
-            <circle cx="28" cy="5" r="2" fill="#fff"/>
-            <ellipse cx="20" cy="18" rx="10" ry="8" fill="#fff"/>
-            <circle cx="10.5" cy="14" r="2.8" fill="#fff"/>
-            <circle cx="29.5" cy="14" r="2.8" fill="#fff"/>
-            <circle cx="15.5" cy="17" r="2" fill="#ff4500"/>
-            <circle cx="24.5" cy="17" r="2" fill="#ff4500"/>
-            <circle cx="15" cy="16.4" r="0.6" fill="#fff"/>
-            <circle cx="24" cy="16.4" r="0.6" fill="#fff"/>
-            <path d="M15 22.5 Q20 26 25 22.5" stroke="#ff4500" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-          </svg>
-        </div>
-        <div class="reddit-comment-main">
-          <div class="reddit-meta">
-            <span class="reddit-username">hafabes</span>
-            <span class="reddit-timestamp">Oct 2015</span>
-          </div>
-          <div class="reddit-body">
-            I just moved off the Halsey J as well! There's a boarded up place on the corner of Broadway and covert that says "covert coffee coming soon" and has cool little spray paint stencils, so that might be a good coffee edition. Otherwise, I have no idea where to go for bars. But I would love to not have to go to the city/Williamsburg for a drink.
-          </div>
-          <div class="reddit-actions">
-            <div class="reddit-action-btn">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" width="13" height="13"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
-              Reply
+    <section class="history-section">
+      <h2>§ i · timeline</h2>
+      <div class="timeline">
+        <figure class="artifact">
+          <blockquote class="post is-reddit">
+            <div class="post-votes" aria-hidden="true"><span>▲</span><span>6</span><span>▼</span></div>
+            <div>
+              <div class="post-header">
+                <svg class="post-avatar" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#ff4500"/><path d="m23 11 4-5" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><g fill="#fff"><circle cx="28" cy="5" r="2"/><ellipse cx="20" cy="18" rx="10" ry="8"/><circle cx="10.5" cy="14" r="2.8"/><circle cx="29.5" cy="14" r="2.8"/></g><g fill="#ff4500"><circle cx="15.5" cy="17" r="2"/><circle cx="24.5" cy="17" r="2"/></g><path d="M15 22.5q5 3.5 10 0" fill="none" stroke="#ff4500" stroke-width="1.2" stroke-linecap="round"/></svg>
+                <div><b>hafabes</b><time datetime="2015-10">Oct 2015</time></div>
+              </div>
+              <p class="post-body">I just moved off the Halsey J as well! There's a boarded up place on the corner of Broadway and covert that says "covert coffee coming soon" and has cool little spray paint stencils, so that might be a good coffee edition. Otherwise, I have no idea where to go for bars. But I would love to not have to go to the city/Williamsburg for a drink.</p>
+              <div class="post-actions" aria-hidden="true"><span><svg class="icon"><use href="#icon-comment"/></svg> Reply</span><span>Share</span><span>Report</span></div>
             </div>
-            <div class="reddit-action-btn">Share</div>
-            <div class="reddit-action-btn">Report</div>
-          </div>
+          </blockquote>
+          <figcaption>reddit · r/bushwick · hafabes · circa october 2015</figcaption>
+        </figure>
+        <figure class="artifact">
+          <blockquote class="post is-facebook">
+            <div class="post-header"><span class="post-avatar" aria-hidden="true">AM</span><div><b>Aaron Mounier</b><time datetime="2015-11-15">November 15, 2015</time></div></div>
+            <p class="post-body">This weekend we did the soft open for Covert Coffee, I can't express the gratitude I feel. It was a truly humbling experience. People I hadn't seen in what seems like forever stopped in, called, text, liked and shared my posts. Flipping the front door sign to "open" was the scariest thing I've done in years, if not in my lifetime. I can't imagine it being possible without the encouragement and support I've received. The words "thank you" can't possibly convey the depth of my appreciation for anyone this message reaches. I'm forever indebted to my friends and family.</p>
+            <div class="post-stats"><span>👍❤️ 147</span><span>12 comments · 8 shares</span></div>
+            <div class="post-actions" aria-hidden="true"><span><svg class="icon"><use href="#icon-like"/></svg> Like</span><span><svg class="icon"><use href="#icon-comment"/></svg> Comment</span><span><svg class="icon"><use href="#icon-share"/></svg> Share</span></div>
+          </blockquote>
+          <figcaption>facebook · nov 15 2015 · aaron mounier · soft open</figcaption>
+        </figure>
+        <figure class="artifact">
+          <blockquote class="post is-patch">
+            <div class="post-header"><b>Patch</b><span>Bushwick, NY</span></div>
+            <div class="post-body">
+              <h3>Little Skips To Take Over Covert Coffee in June</h3>
+              <p class="byline">Kathleen Culliton · May 3, 2017</p>
+              <p>Little Skips will take over Covert Coffee at the intersection of Broadway and Hudson Boulevard near the Halsey Street station in June, as announced by Covert Coffee owner Aaron Mounier on Instagram. The takeover occurs after Covert Coffee operated at 1643 Broadway for less than two years.</p>
+            </div>
+          </blockquote>
+          <figcaption>patch.com · may 3 2017 · kathleen culliton</figcaption>
+        </figure>
+        <figure class="artifact">
+          <blockquote class="post is-facebook">
+            <div class="post-header"><span class="post-avatar" aria-hidden="true">AM</span><div><b>Aaron Mounier</b><time datetime="2017-05">May 2017</time></div></div>
+            <p class="post-body">I am very excited to share that June 1st Covert Coffee will become part of a Bushwick Institution, "Little Skips!" And while you'll see some familiar faces gracing the shop, you'll no longer have to endure my terrible stories while waiting to pay. I'm leaving the shop in the very capable hands of the Little Skips team. Thank you for allowing me to be part of your lives. This past year and a half has been surreal.</p>
+            <div class="post-actions" aria-hidden="true"><span><svg class="icon"><use href="#icon-like"/></svg> Like</span><span><svg class="icon"><use href="#icon-comment"/></svg> Comment</span><span><svg class="icon"><use href="#icon-share"/></svg> Share</span></div>
+          </blockquote>
+          <figcaption>facebook · may 2017 · aaron mounier · little skips handoff</figcaption>
+        </figure>
+        <p class="timeline-gap">· · ·  6 years later  · · ·</p>
+        <figure class="artifact">
+          <blockquote class="post is-instagram">
+            <div class="post-header"><span class="post-avatar" aria-hidden="true">C</span><b>covertcoffeebk</b></div>
+            <img src="/photos/history/ig-return-2023.webp" alt="Window counter with leather stools and hanging plants at night" width="640" height="800" loading="lazy" decoding="async">
+            <div class="post-icons" aria-hidden="true"><svg class="icon"><use href="#icon-heart"/></svg><svg class="icon"><use href="#icon-comment"/></svg><svg class="icon"><use href="#icon-send"/></svg></div>
+            <div class="post-body">
+              <p><b>149 likes</b></p>
+              <p><b>covertcoffeebk</b> New residents</p>
+              <p><b>madisoncruznyc</b> Is it open? AAron is back?? <small>124w</small></p>
+              <p class="is-reply"><b>covertcoffeebk</b> @madisoncruznyc, and pretty damn excited about it! <small>124w</small></p>
+              <time datetime="2023-10-25">October 25, 2023</time>
+            </div>
+          </blockquote>
+          <figcaption>instagram · oct 25 2023 · @covertcoffeebk</figcaption>
+        </figure>
+        <figure class="artifact">
+          <blockquote class="post is-instagram">
+            <div class="post-header"><span class="post-avatar" aria-hidden="true">C</span><b>covertcoffeebk</b></div>
+            <img src="/photos/history/ig-reopen-2023.webp" alt="Wooden sign reading Open in the shop window" width="640" height="800" loading="lazy" decoding="async">
+            <div class="post-icons" aria-hidden="true"><svg class="icon"><use href="#icon-heart"/></svg><svg class="icon"><use href="#icon-comment"/></svg><svg class="icon"><use href="#icon-send"/></svg></div>
+            <div class="post-body">
+              <p><b>118 likes</b></p>
+              <time datetime="2023-11-21">November 21, 2023</time>
+            </div>
+          </blockquote>
+          <figcaption>instagram · nov 21 2023 · @covertcoffeebk · open</figcaption>
+        </figure>
+        <figure class="artifact">
+          <blockquote class="post is-instagram">
+            <div class="post-header"><span class="post-avatar" aria-hidden="true">C</span><b>covertcoffeebk</b></div>
+            <img src="/photos/history/ig-1year-2024.webp" alt="Gold hand-lettered Covert sign on the shop window" width="640" height="480" loading="lazy" decoding="async">
+            <div class="post-icons" aria-hidden="true"><svg class="icon"><use href="#icon-heart"/></svg><svg class="icon"><use href="#icon-comment"/></svg><svg class="icon"><use href="#icon-send"/></svg></div>
+            <div class="post-body">
+              <p><b>297 likes</b></p>
+              <p><b>covertcoffeebk</b> Today is our one year anniversary and we want to give a huge thanks to everyone that has helped us to get to this point! It's far too many people to attempt to thank individually. We appreciate all of it!</p>
+              <time datetime="2024-11-20">November 20, 2024</time>
+            </div>
+          </blockquote>
+          <figcaption>instagram · nov 20 2024 · @covertcoffeebk · 1 year</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="history-section">
+      <h2>§ ii · early days</h2>
+      <ul class="photo-grid is-early">
+        <li><a href="/photos/history/v1/early%20days.webp"><img src="/photos/history/v1/early%20days.webp" alt="Two yellow mugs on the window counter at night, with a round hanging sign reading Covert behind them" width="720" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/1517822_10100875172763824_8811581896649551502_n.webp"><img src="/photos/history/v1/1517822_10100875172763824_8811581896649551502_n.webp" alt="Gutted interior with exposed wall studs and debris on the floor" width="720" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/10888509_10100875172778794_8122135182119114938_n.webp"><img src="/photos/history/v1/10888509_10100875172778794_8122135182119114938_n.webp" alt="Torn-out drywall piled in front of an exposed brick wall" width="720" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/11040398_10101114380988624_1443878349808503204_n.webp"><img src="/photos/history/v1/11040398_10101114380988624_1443878349808503204_n.webp" alt="New tiled work counter with a sink, coffee brewers and espresso machine" width="720" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/11267726_10100998086054604_1648789125103718406_n.webp"><img src="/photos/history/v1/11267726_10100998086054604_1648789125103718406_n.webp" alt="Bare ceiling joists and new metal framing at the storefront during construction" width="720" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/11817225_10101081454922724_6267548244285099939_n.webp"><img src="/photos/history/v1/11817225_10101081454922724_6267548244285099939_n.webp" alt="Long wooden table and folding chairs against the exposed brick wall" width="960" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/11904049_10101085941371844_831117229763057487_n.webp"><img src="/photos/history/v1/11904049_10101085941371844_831117229763057487_n.webp" alt="Lit brick alcove framed by dark painted panelling" width="720" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/11998942_10101114380973654_9059087226865773339_n.webp"><img src="/photos/history/v1/11998942_10101114380973654_9059087226865773339_n.webp" alt="Espresso machine, grinders and steel pitchers behind the counter" width="720" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/12195836_10101150216299374_1105613124009199268_n.webp"><img src="/photos/history/v1/12195836_10101150216299374_1105613124009199268_n.webp" alt="Round hanging Covert sign under a wood ceiling and warm lights" width="720" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/12316344_919803748067266_1480870731936971481_n.webp"><img src="/photos/history/v1/12316344_919803748067266_1480870731936971481_n.webp" alt="Glass domes of muffins and pastries lined up along the counter" width="720" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/13502635_10101333700001564_6091817249567268934_o.webp"><img src="/photos/history/v1/13502635_10101333700001564_6091817249567268934_o.webp" alt="Two lattes in black cups on the marble counter" width="1080" height="1080" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/14707965_10101445730965614_834634495966879104_o.webp"><img src="/photos/history/v1/14707965_10101445730965614_834634495966879104_o.webp" alt="Sneaker-print and Brooklyn cushions on the banquette" width="1080" height="1080" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/15937257_10101554310875604_1774578666174758527_o.webp"><img src="/photos/history/v1/15937257_10101554310875604_1774578666174758527_o.webp" alt="Two coffee cups in front of a cartoon playing on the projector screen" width="1080" height="1080" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/16178579_10101569560185864_7285098154539495865_o.webp"><img src="/photos/history/v1/16178579_10101569560185864_7285098154539495865_o.webp" alt="Vintage Coca-Cola cash register beside a modern touchscreen till" width="1080" height="1190" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/10380748_10101138867108244_5867667160940295112_n.webp"><img src="/photos/history/v1/10380748_10101138867108244_5867667160940295112_n.webp" alt="Tiled front counter and lounge chairs by the windows at night" width="717" height="960" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/47e2b05540ba3d9ce7bf172d0c58e6c4e7c93d4d_573x422_crop.webp"><img src="/photos/history/v1/47e2b05540ba3d9ce7bf172d0c58e6c4e7c93d4d_573x422_crop.webp" alt="Shelves stocked with bags of coffee beans" width="573" height="422" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/mocha%20java.webp"><img src="/photos/history/v1/mocha%20java.webp" alt="Three men behind the counter, each holding up a tin of coffee" width="1080" height="1169" loading="lazy" decoding="async"></a></li>
+        <li><a href="/photos/history/v1/411873199_18404294116037279_743683065847560319_n.webp"><img src="/photos/history/v1/411873199_18404294116037279_743683065847560319_n.webp" alt="Brick wall, ceiling fan and window seating by the storefront" width="1400" height="1750" loading="lazy" decoding="async"></a></li>
+      </ul>
+    </section>
+
+    <section class="history-section">
+      <h2>§ iii · history of the building</h2>
+      <div class="newspaper reveal">
+        <p class="newspaper-title">A History of 1643 Broadway</p>
+        <div class="newspaper-columns">
+          <h3>The Neighborhood Before the Building</h3>
+          <p>The neighborhoods surrounding Covert Coffee are as unique and interesting as any in New York City. Newspapers and fire insurance maps meticulously archived and made available by Brooklyn Public Library offer insight as to what it must have been like here, if you were to visit Covert Coffee during the 1880s.</p>
+          <p>A couple blocks up at Covert and Evergreen was Roth farm, where neighbors would fetch well-water for their houses and local kids would stash scrap wood for bonfires. Four blocks further laid the city line at Irving Ave. There was Ol' Fink's Pond on Central Ave and Schafer Street, which served the neighborhood as a swimming hole (bare) in Summer and skating pond in Winter.</p>
         </div>
+        <button class="chip" type="button" command="show-modal" commandfor="article">read more ↗</button>
       </div>
+    </section>
+
+    <section class="history-section">
+      <h2>§ iv · the building · 1980s</h2>
+      <ul class="photo-grid is-clippings is-wide">
+        <li><a href="/photos/history/clippings/1980s.webp"><figure><img src="/photos/history/clippings/1980s.webp" alt="1980s · Broadway-Bushwick corridor" width="640" height="353" loading="lazy" decoding="async"><figcaption>1980s · Broadway-Bushwick corridor</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/1980s%20up%20close.webp"><figure><img src="/photos/history/clippings/1980s%20up%20close.webp" alt="1980s · up close" width="220" height="313" loading="lazy" decoding="async"><figcaption>1980s · up close</figcaption></figure></a></li>
+      </ul>
+    </section>
+
+    <section class="history-section">
+      <h2>§ v · newspaper clippings · 1887–1975</h2>
+      <ul class="photo-grid is-clippings is-wide">
+        <li><a href="/photos/history/clippings/Brooklyn_Times_Union_Sat__Oct_22__1887_.webp"><figure><img src="/photos/history/thumbs/clippings/Brooklyn_Times_Union_Sat__Oct_22__1887_.webp" alt="Brooklyn Times Union · Oct 22, 1887" width="693" height="747" loading="lazy" decoding="async"><figcaption>Brooklyn Times Union · Oct 22, 1887</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Mon__Feb_29__1892_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Brooklyn_Daily_Eagle_Mon__Feb_29__1892_.webp" alt="Brooklyn Daily Eagle · Feb 29, 1892" width="582" height="747" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Feb 29, 1892</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Mob%20Story%20in%20Bushwick%20-%20The_Brooklyn_Citizen_Sat__Aug_19__1893_.webp"><figure><img src="/photos/history/thumbs/clippings/Mob%20Story%20in%20Bushwick%20-%20The_Brooklyn_Citizen_Sat__Aug_19__1893_.webp" alt="Mob Story in Bushwick · Aug 19, 1893" width="560" height="792" loading="lazy" decoding="async"><figcaption>Mob Story in Bushwick · Aug 19, 1893</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Brooklyn_Times_Union_Tue__Oct_30__1894_.webp"><figure><img src="/photos/history/thumbs/clippings/Brooklyn_Times_Union_Tue__Oct_30__1894_.webp" alt="Cool Burglar · Oct 30, 1894" width="955" height="747" loading="lazy" decoding="async"><figcaption>Cool Burglar · Oct 30, 1894</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Fri__Jul_10__1896_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Brooklyn_Daily_Eagle_Fri__Jul_10__1896_.webp" alt="Brooklyn Daily Eagle · Jul 10, 1896" width="894" height="747" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Jul 10, 1896</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Fri__Jan_18__1901_.webp"><figure><img src="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Fri__Jan_18__1901_.webp" alt="For Sale: 1643 Broadway · Jan 18, 1901" width="1400" height="652" loading="lazy" decoding="async"><figcaption>For Sale: 1643 Broadway · Jan 18, 1901</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Chat_Sat__Mar_21__1903_.webp"><figure><img src="/photos/history/clippings/The_Chat_Sat__Mar_21__1903_.webp" alt="The Chat · Mar 21, 1903" width="1400" height="492" loading="lazy" decoding="async"><figcaption>The Chat · Mar 21, 1903</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Boy%20Fooled%20Uncle%20Sam%20The_Brooklyn_Daily_Eagle_Thu__Oct_8__1903_.webp"><figure><img src="/photos/history/thumbs/clippings/Boy%20Fooled%20Uncle%20Sam%20The_Brooklyn_Daily_Eagle_Thu__Oct_8__1903_.webp" alt="Boy Fooled Uncle Sam · Oct 8, 1903" width="560" height="1222" loading="lazy" decoding="async"><figcaption>Boy Fooled Uncle Sam · Oct 8, 1903</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Oct_11__1903_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Brooklyn_Daily_Eagle_Sun__Oct_11__1903_.webp" alt="Brooklyn Daily Eagle · Oct 11, 1903" width="560" height="764" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Oct 11, 1903</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Chat_Sat__Nov_21__1903_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Chat_Sat__Nov_21__1903_.webp" alt="The Chat · Nov 21, 1903" width="560" height="803" loading="lazy" decoding="async"><figcaption>The Chat · Nov 21, 1903</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Raid%20on%20The%20L%20The_Chat_Sat__Mar_26__1904_.webp"><figure><img src="/photos/history/thumbs/clippings/Raid%20on%20The%20L%20The_Chat_Sat__Mar_26__1904_.webp" alt="Raid on The L · Mar 26, 1904" width="560" height="835" loading="lazy" decoding="async"><figcaption>Raid on The L · Mar 26, 1904</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Chat_Sat__Apr_4__1908_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Chat_Sat__Apr_4__1908_.webp" alt="The Chat · Apr 4, 1908" width="1089" height="747" loading="lazy" decoding="async"><figcaption>The Chat · Apr 4, 1908</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Cooper%20St%20was%20always%20noisy,%20The_Chat_Sat__Oct_3__1908_.webp"><figure><img src="/photos/history/thumbs/clippings/Cooper%20St%20was%20always%20noisy,%20The_Chat_Sat__Oct_3__1908_.webp" alt="Cooper St Was Always Noisy · Oct 3, 1908" width="560" height="3145" loading="lazy" decoding="async"><figcaption>Cooper St Was Always Noisy · Oct 3, 1908</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Brooklyn_Times_Union_Fri__Jun_25__1909_.webp"><figure><img src="/photos/history/thumbs/clippings/Brooklyn_Times_Union_Fri__Jun_25__1909_.webp" alt="Brooklyn Times Union · Jun 25, 1909" width="858" height="747" loading="lazy" decoding="async"><figcaption>Brooklyn Times Union · Jun 25, 1909</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Chat_Sat__Apr_9__1910_.webp"><figure><img src="/photos/history/clippings/The_Chat_Sat__Apr_9__1910_.webp" alt="The Chat · Apr 9, 1910" width="1400" height="320" loading="lazy" decoding="async"><figcaption>The Chat · Apr 9, 1910</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Chat_Sat__Jan_6__1912_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Chat_Sat__Jan_6__1912_.webp" alt="The Chat · Jan 6, 1912" width="560" height="1240" loading="lazy" decoding="async"><figcaption>The Chat · Jan 6, 1912</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Bohacks%20Honeymoon%20The_Chat_Sat__May_23__1914_.webp"><figure><img src="/photos/history/thumbs/clippings/Bohacks%20Honeymoon%20The_Chat_Sat__May_23__1914_.webp" alt="Bohack&#x27;s Honeymoon · May 23, 1914" width="560" height="768" loading="lazy" decoding="async"><figcaption>Bohack&#x27;s Honeymoon · May 23, 1914</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Chat_Sat__May_20__1916_.webp"><figure><img src="/photos/history/clippings/The_Chat_Sat__May_20__1916_.webp" alt="The Chat · May 20, 1916" width="1400" height="365" loading="lazy" decoding="async"><figcaption>The Chat · May 20, 1916</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Mar_6__1921_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Brooklyn_Daily_Eagle_Sun__Mar_6__1921_.webp" alt="Brooklyn Daily Eagle · Mar 6, 1921" width="560" height="902" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Mar 6, 1921</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Christmas%20on%20Broadway%20Brooklyn_Times_Union_Fri__Dec_16__1921_.webp"><figure><img src="/photos/history/thumbs/clippings/Christmas%20on%20Broadway%20Brooklyn_Times_Union_Fri__Dec_16__1921_.webp" alt="Christmas on Broadway · Dec 16, 1921" width="943" height="747" loading="lazy" decoding="async"><figcaption>Christmas on Broadway · Dec 16, 1921</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/life%20on%20covertBrooklyn_Times_Union_Fri__Apr_28__1922_.webp"><figure><img src="/photos/history/thumbs/clippings/life%20on%20covertBrooklyn_Times_Union_Fri__Apr_28__1922_.webp" alt="Life on Covert St · Apr 28, 1922" width="667" height="747" loading="lazy" decoding="async"><figcaption>Life on Covert St · Apr 28, 1922</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/7%20Covert%20The_Chat_Sat__Nov_8__1924_.webp"><figure><img src="/photos/history/thumbs/clippings/7%20Covert%20The_Chat_Sat__Nov_8__1924_.webp" alt="7 Covert · Nov 8, 1924" width="1126" height="747" loading="lazy" decoding="async"><figcaption>7 Covert · Nov 8, 1924</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Chat_Sat__Sep_25__1926_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Chat_Sat__Sep_25__1926_.webp" alt="The Chat · Sep 25, 1926" width="560" height="1841" loading="lazy" decoding="async"><figcaption>The Chat · Sep 25, 1926</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Fri__Apr_6__1928_.webp"><figure><img src="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Fri__Apr_6__1928_.webp" alt="Brooklyn Daily Eagle · Apr 6, 1928" width="1400" height="681" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Apr 6, 1928</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/7%20Covert%20St%20The_Chat_Sat__Mar_30__1929_.webp"><figure><img src="/photos/history/thumbs/clippings/7%20Covert%20St%20The_Chat_Sat__Mar_30__1929_.webp" alt="7 Covert St · Mar 30, 1929" width="743" height="747" loading="lazy" decoding="async"><figcaption>7 Covert St · Mar 30, 1929</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/7%20Covert%20The_Chat_Fri__Oct_25__1929_.webp"><figure><img src="/photos/history/thumbs/clippings/7%20Covert%20The_Chat_Fri__Oct_25__1929_.webp" alt="7 Covert · Oct 25, 1929" width="1003" height="747" loading="lazy" decoding="async"><figcaption>7 Covert · Oct 25, 1929</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Kidnapped%20and%20Robbed%20at%20Halsey%20The_Standard_Union_Sat__Dec_19__1931_.webp"><figure><img src="/photos/history/thumbs/clippings/Kidnapped%20and%20Robbed%20at%20Halsey%20The_Standard_Union_Sat__Dec_19__1931_.webp" alt="Kidnapped at Halsey · Dec 19, 1931" width="560" height="2635" loading="lazy" decoding="async"><figcaption>Kidnapped at Halsey · Dec 19, 1931</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Chauncey%20Vending%20Machine%20Looted%20Brooklyn_Times_Union_Mon__Jul_24__1933_.webp"><figure><img src="/photos/history/thumbs/clippings/Chauncey%20Vending%20Machine%20Looted%20Brooklyn_Times_Union_Mon__Jul_24__1933_.webp" alt="Chauncey Vending Machine Looted · Jul 24, 1933" width="560" height="1232" loading="lazy" decoding="async"><figcaption>Chauncey Vending Machine Looted · Jul 24, 1933</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Burguin_s%20Letter%20The_Brooklyn_Daily_Eagle_Sun__Nov_20__1938_.webp"><figure><img src="/photos/history/thumbs/clippings/Burguin_s%20Letter%20The_Brooklyn_Daily_Eagle_Sun__Nov_20__1938_.webp" alt="Burguin&#x27;s Letter · Nov 20, 1938" width="703" height="747" loading="lazy" decoding="async"><figcaption>Burguin&#x27;s Letter · Nov 20, 1938</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Remembering%20The%20Corener%20The_Brooklyn_Daily_Eagle_Sun__Nov_5__1939_.webp"><figure><img src="/photos/history/thumbs/clippings/Remembering%20The%20Corener%20The_Brooklyn_Daily_Eagle_Sun__Nov_5__1939_.webp" alt="Remembering The Corner · Nov 5, 1939" width="560" height="800" loading="lazy" decoding="async"><figcaption>Remembering The Corner · Nov 5, 1939</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Bushwick_s%20Close%20to%20My%20Heart%20Memory%20The_Brooklyn_Daily_Eagle_Sun__Nov_19__1939_.webp"><figure><img src="/photos/history/clippings/Bushwick_s%20Close%20to%20My%20Heart%20Memory%20The_Brooklyn_Daily_Eagle_Sun__Nov_19__1939_.webp" alt="Bushwick&#x27;s Close to My Heart · Nov 19, 1939" width="1400" height="531" loading="lazy" decoding="async"><figcaption>Bushwick&#x27;s Close to My Heart · Nov 19, 1939</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Good%20Memories%20The_Brooklyn_Daily_Eagle_Sun__Jan_21__1940_.webp"><figure><img src="/photos/history/thumbs/clippings/Good%20Memories%20The_Brooklyn_Daily_Eagle_Sun__Jan_21__1940_.webp" alt="Good Memories · Jan 21, 1940" width="560" height="765" loading="lazy" decoding="async"><figcaption>Good Memories · Jan 21, 1940</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Jan_21__1940_.webp"><figure><img src="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Jan_21__1940_.webp" alt="Brooklyn Daily Eagle · Jan 21, 1940" width="1400" height="811" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Jan 21, 1940</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Aug_20__1944_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Brooklyn_Daily_Eagle_Sun__Aug_20__1944_.webp" alt="Brooklyn Daily Eagle · Aug 20, 1944" width="560" height="1192" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Aug 20, 1944</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Feb_25__1945_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Brooklyn_Daily_Eagle_Sun__Feb_25__1945_.webp" alt="Brooklyn Daily Eagle · Feb 25, 1945" width="633" height="747" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Feb 25, 1945</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Jul_22__1945_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Brooklyn_Daily_Eagle_Sun__Jul_22__1945_.webp" alt="Brooklyn Daily Eagle · Jul 22, 1945" width="825" height="747" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Jul 22, 1945</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Dec_15__1946_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Brooklyn_Daily_Eagle_Sun__Dec_15__1946_.webp" alt="Brooklyn Daily Eagle · Dec 15, 1946" width="560" height="1640" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Dec 15, 1946</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Jun_12__1949_.webp"><figure><img src="/photos/history/thumbs/clippings/The_Brooklyn_Daily_Eagle_Sun__Jun_12__1949_.webp" alt="Brooklyn Daily Eagle · Jun 12, 1949" width="560" height="3254" loading="lazy" decoding="async"><figcaption>Brooklyn Daily Eagle · Jun 12, 1949</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Puerto%20Ricans%20The_Williamsburg_News_Fri__Sep_20__1957_.webp"><figure><img src="/photos/history/thumbs/clippings/Puerto%20Ricans%20The_Williamsburg_News_Fri__Sep_20__1957_.webp" alt="Puerto Ricans · Williamsburg News · Sep 20, 1957" width="560" height="1558" loading="lazy" decoding="async"><figcaption>Puerto Ricans · Williamsburg News · Sep 20, 1957</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Kings_County_Chronicle_Tue__Sep_30__1958_.webp"><figure><img src="/photos/history/thumbs/clippings/Kings_County_Chronicle_Tue__Sep_30__1958_.webp" alt="Kings County Chronicle · Sep 30, 1958" width="967" height="747" loading="lazy" decoding="async"><figcaption>Kings County Chronicle · Sep 30, 1958</figcaption></figure></a></li>
+        <li><a href="/photos/history/clippings/Lucy_s%20Lunch%20Health%20Code%20Violation%20Daily_News_Tue__Feb_4__1975_.webp"><figure><img src="/photos/history/thumbs/clippings/Lucy_s%20Lunch%20Health%20Code%20Violation%20Daily_News_Tue__Feb_4__1975_.webp" alt="Lucy&#x27;s Lunch · Daily News · Feb 4, 1975" width="1055" height="747" loading="lazy" decoding="async"><figcaption>Lucy&#x27;s Lunch · Daily News · Feb 4, 1975</figcaption></figure></a></li>
+      </ul>
+    </section>
+
+    <section class="history-section">
+      <h2>§ vi · maps · 1880–1907</h2>
+      <ul class="photo-grid is-maps is-wide">
+        <li><a href="/photos/history/maps/sanborn%20map%201880.jpeg"><figure><img src="/photos/history/thumbs/maps/sanborn%20map%201880.webp" alt="Sanborn Fire Insurance Map, 1880" width="859" height="560" loading="lazy" decoding="async"><figcaption>Sanborn Fire Insurance Map · 1880</figcaption></figure></a></li>
+        <li><a href="/photos/history/maps/1888%20Sanborn%20Vol%209.jpeg"><figure><img src="/photos/history/thumbs/maps/1888%20Sanborn%20Vol%209.webp" alt="Sanborn Fire Insurance Map, Vol. 9, 1888" width="758" height="560" loading="lazy" decoding="async"><figcaption>Sanborn Vol. 9 · 1888</figcaption></figure></a></li>
+        <li><a href="/photos/history/maps/1898%20map.jpeg"><figure><img src="/photos/history/thumbs/maps/1898%20map.webp" alt="Map of the neighborhood, 1898" width="768" height="560" loading="lazy" decoding="async"><figcaption>Neighborhood Map · 1898</figcaption></figure></a></li>
+        <li><a href="/photos/history/maps/1898%20key.jpeg"><figure><img src="/photos/history/thumbs/maps/1898%20key.webp" alt="Map key, 1898" width="763" height="560" loading="lazy" decoding="async"><figcaption>Map Key · 1898</figcaption></figure></a></li>
+        <li><a href="/photos/history/maps/1907%20map.jpeg"><figure><img src="/photos/history/thumbs/maps/1907%20map.webp" alt="Map of the neighborhood, 1907" width="560" height="834" loading="lazy" decoding="async"><figcaption>Neighborhood Map · 1907</figcaption></figure></a></li>
+        <li><a href="/photos/history/maps/1907%20key.jpeg"><figure><img src="/photos/history/thumbs/maps/1907%20key.webp" alt="Map key, 1907" width="743" height="560" loading="lazy" decoding="async"><figcaption>Map Key · 1907</figcaption></figure></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <dialog class="article" id="article" closedby="any" aria-labelledby="article-title">
+    <div class="article-close">
+      <button class="close-button" type="button" command="close" commandfor="article">✕ close</button>
     </div>
-    <div class="artifact-caption">reddit · r/bushwick · hafabes · circa october 2015</div>
-    </div>
-
-    <!-- ── FACEBOOK POST — Aaron Mounier, Nov 15 2015 · soft open ── -->
-    <div class="social-artifact">
-    <div class="fb-card">
-      <div class="fb-post-header">
-        <div class="fb-post-left">
-          <div class="fb-avatar">
-            <span class="fb-avatar-initials">AM</span>
-          </div>
-          <div class="fb-name-block">
-            <span class="fb-name">Aaron Mounier</span>
-            <span class="fb-meta">
-              November 15, 2015 ·
-              <svg viewBox="0 0 16 16" fill="#b0b3b8"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zm0 1a6 6 0 110 12A6 6 0 018 2zm0 2a1 1 0 00-1 1v4l3 2 .5-.9L8 9V5a1 1 0 00-1-1z"/></svg>
-            </span>
-          </div>
-        </div>
-        <div class="fb-dots">···</div>
-      </div>
-
-      <div class="fb-post-text small">
-        This weekend we did the soft open for Covert Coffee, I can't express the gratitude I feel. It was a truly humbling experience. People I hadn't seen in what seems like forever stopped in, called, text, liked and shared my posts. Flipping the front door sign to "open" was the scariest thing I've done in years, if not in my lifetime. I can't imagine it being possible without the encouragement and support I've received. The words "thank you" can't possibly convey the depth of my appreciation for anyone this message reaches. I'm forever indebted to my friends and family.
-      </div>
-
-      <div class="fb-reactions-bar">
-        <div class="fb-reaction-count">
-          <div class="fb-reaction-icons">
-            <div class="fb-reaction-icon like">👍</div>
-            <div class="fb-reaction-icon love">❤️</div>
-          </div>
-          147
-        </div>
-        <div style="font-size:0.68rem;color:#90949c;font-family:'Courier New',monospace;">12 comments · 8 shares</div>
-      </div>
-
-      <div class="fb-action-row">
-        <div class="fb-action">
-          <svg viewBox="0 0 24 24"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/></svg>
-          Like
-        </div>
-        <div class="fb-action">
-          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
-          Comment
-        </div>
-        <div class="fb-action">
-          <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-          Share
-        </div>
-      </div>
-    </div>
-    <div class="artifact-caption">facebook · nov 15 2015 · aaron mounier · soft open</div>
-    </div>
-
-    <!-- ── PATCH ARTICLE — May 3, 2017 ── -->
-    <div class="social-artifact">
-    <div class="patch-card">
-      <div class="patch-header">
-        <span class="patch-logo">Patch</span>
-        <span class="patch-location">Bushwick, NY</span>
-      </div>
-      <div class="patch-body">
-        <div class="patch-headline">Little Skips To Take Over Covert Coffee in June</div>
-        <div class="patch-meta">Kathleen Culliton · May 3, 2017</div>
-        <div class="patch-text">
-          Little Skips will take over Covert Coffee at the intersection of Broadway and Hudson Boulevard near the Halsey Street station in June, as announced by Covert Coffee owner Aaron Mounier on Instagram. The takeover occurs after Covert Coffee operated at 1643 Broadway for less than two years.
-        </div>
-      </div>
-    </div>
-    <div class="artifact-caption">patch.com · may 3 2017 · kathleen culliton</div>
-    </div>
-
-    <!-- ── FACEBOOK POST — Aaron Mounier, May 2017 · Little Skips handoff ── -->
-    <div class="social-artifact">
-    <div class="fb-card">
-      <div class="fb-post-header">
-        <div class="fb-post-left">
-          <div class="fb-avatar">
-            <span class="fb-avatar-initials">AM</span>
-          </div>
-          <div class="fb-name-block">
-            <span class="fb-name">Aaron Mounier</span>
-            <span class="fb-meta">
-              May 2017 ·
-              <svg viewBox="0 0 16 16" fill="#b0b3b8"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zm0 1a6 6 0 110 12A6 6 0 018 2zm0 2a1 1 0 00-1 1v4l3 2 .5-.9L8 9V5a1 1 0 00-1-1z"/></svg>
-            </span>
-          </div>
-        </div>
-        <div class="fb-dots">···</div>
-      </div>
-
-      <div class="fb-post-text small">
-        I am very excited to share that June 1st Covert Coffee will become part of a Bushwick Institution, "Little Skips!" And while you'll see some familiar faces gracing the shop, you'll no longer have to endure my terrible stories while waiting to pay. I'm leaving the shop in the very capable hands of the Little Skips team. Thank you for allowing me to be part of your lives. This past year and a half has been surreal.
-      </div>
-
-      <div class="fb-action-row">
-        <div class="fb-action">
-          <svg viewBox="0 0 24 24"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/></svg>
-          Like
-        </div>
-        <div class="fb-action">
-          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
-          Comment
-        </div>
-        <div class="fb-action">
-          <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-          Share
-        </div>
-      </div>
-    </div>
-    <div class="artifact-caption">facebook · may 2017 · aaron mounier · little skips handoff</div>
-    </div>
-
-    <div class="timeline-gap">· · ·  6 years later  · · ·</div>
-
-    <!-- ── INSTAGRAM POST — @covertcoffeebk, Oct 25 2023 · "New residents" ── -->
-    <div class="social-artifact">
-    <div class="ig-card">
-      <div class="ig-header">
-        <div class="ig-avatar"><div class="ig-avatar-inner">C</div></div>
-        <span class="ig-username">covertcoffeebk</span>
-      </div>
-      <img class="ig-image" src="photos/history/ig-return-2023.webp" alt="">
-      <div class="ig-actions">
-        <div class="ig-action-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
-        <div class="ig-action-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
-        <div class="ig-action-icon"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div>
-      </div>
-      <div class="ig-likes">149 likes</div>
-      <div class="ig-caption"><strong>covertcoffeebk</strong> New residents</div>
-      <div class="ig-comments">
-        <div class="ig-comment"><strong>madisoncruznyc</strong> Is it open? AAron is back?? <span class="ig-comment-meta">124w</span></div>
-        <div class="ig-comment" style="padding-left:12px;"><strong>covertcoffeebk</strong> @madisoncruznyc, and pretty damn excited about it! <span class="ig-comment-meta">124w</span></div>
-      </div>
-      <div class="ig-timestamp">October 25, 2023</div>
-    </div>
-    <div class="artifact-caption">instagram · oct 25 2023 · @covertcoffeebk</div>
-    </div>
-
-    <!-- ── INSTAGRAM POST — @covertcoffeebk, Nov 21 2023 · official reopening ── -->
-    <div class="social-artifact">
-    <div class="ig-card">
-      <div class="ig-header">
-        <div class="ig-avatar"><div class="ig-avatar-inner">C</div></div>
-        <span class="ig-username">covertcoffeebk</span>
-      </div>
-      <img class="ig-image" src="photos/history/ig-reopen-2023.webp" alt="">
-      <div class="ig-actions">
-        <div class="ig-action-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
-        <div class="ig-action-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
-        <div class="ig-action-icon"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div>
-      </div>
-      <div class="ig-likes">118 likes</div>
-      <div class="ig-timestamp">November 21, 2023</div>
-    </div>
-    <div class="artifact-caption">instagram · nov 21 2023 · @covertcoffeebk · open</div>
-    </div>
-
-    <!-- ── INSTAGRAM POST — @covertcoffeebk, Nov 20 2024 · 1 year anniversary ── -->
-    <div class="social-artifact">
-    <div class="ig-card">
-      <div class="ig-header">
-        <div class="ig-avatar"><div class="ig-avatar-inner">C</div></div>
-        <span class="ig-username">covertcoffeebk</span>
-      </div>
-      <img class="ig-image" src="photos/history/ig-1year-2024.webp" alt="">
-      <div class="ig-actions">
-        <div class="ig-action-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
-        <div class="ig-action-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
-        <div class="ig-action-icon"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div>
-      </div>
-      <div class="ig-likes">297 likes</div>
-      <div class="ig-caption"><strong>covertcoffeebk</strong> Today is our one year anniversary and we want to give a huge thanks to everyone that has helped us to get to this point! It's far too many people to attempt to thank individually. We appreciate all of it!</div>
-      <div class="ig-timestamp">November 20, 2024</div>
-    </div>
-    <div class="artifact-caption">instagram · nov 20 2024 · @covertcoffeebk · 1 year</div>
-    </div>
-
-  </div>
-
-  <hr class="section-rule">
-
-  <!-- ══════════════════════════════════════════════════════
-       § 2  EARLY DAYS PHOTO GALLERY
-  ══════════════════════════════════════════════════════ -->
-  <span class="section-label reveal">§ ii — early days</span>
-
-  <div class="early-days reveal">
-    <div class="gallery-grid" id="early-gallery">
-      <!-- populated by JS -->
-    </div>
-  </div>
-
-  <hr class="section-rule">
-
-  <!-- ══════════════════════════════════════════════════════
-       § 3  HISTORY OF THE BUILDING
-  ══════════════════════════════════════════════════════ -->
-  <span class="section-label reveal">§ iii — history of the building</span>
-
-  <div class="newspaper reveal">
-    <div class="newspaper-inner">
-      <div class="newspaper-flag">
-        <div class="flag-title">A History of 1643 Broadway</div>
-      </div>
-
-      <div class="newspaper-cols">
-
-        <h3 class="newspaper-col-head">The Neighborhood Before the Building</h3>
-
-        <p>The neighborhoods surrounding Covert Coffee are as unique and interesting as any in New York City. Newspapers and fire insurance maps meticulously archived and made available by Brooklyn Public Library offer insight as to what it must have been like here, if you were to visit Covert Coffee during the 1880s.</p>
-
-        <p>A couple blocks up at Covert and Evergreen was Roth farm, where neighbors would fetch well-water for their houses and local kids would stash scrap wood for bonfires. Four blocks further laid the city line at Irving Ave. There was Ol' Fink's Pond on Central Ave and Schafer Street, which served the neighborhood as a swimming hole (bare) in Summer and skating pond in Winter.</p>
-
-      </div>
-      <button class="read-more-btn" onclick="document.getElementById('history-lightbox').classList.add('open')">read more ↗</button>
-    </div>
-  </div>
-
-  <div class="history-lightbox" id="history-lightbox">
-    <div class="history-lightbox-inner">
-      <button class="history-lightbox-close" onclick="document.getElementById('history-lightbox').classList.remove('open')">✕ close</button>
-      <div class="history-lightbox-content">
-        <div class="newspaper-flag" style="margin-bottom:24px;">
-          <div class="flag-title">A History of 1643 Broadway</div>
-        </div>
-
-        <h3 class="newspaper-col-head">The Neighborhood Before the Building</h3>
-
-        <p>The neighborhoods surrounding Covert Coffee are as unique and interesting as any in New York City. Newspapers and fire insurance maps meticulously archived and made available by Brooklyn Public Library offer insight as to what it must have been like here, if you were to visit Covert Coffee during the 1880s.</p>
-
-        <p>A couple blocks up at Covert and Evergreen was Roth farm, where neighbors would fetch well-water for their houses and local kids would stash scrap wood for bonfires. Four blocks further laid the city line at Irving Ave. There was Ol' Fink's Pond on Central Ave and Schafer Street, which served the neighborhood as a swimming hole (bare) in Summer and skating pond in Winter.</p>
-
-        <span class="citation">Edgar A. Steup · Brooklyn Daily Eagle, Jan 21, 1940 · Page 48</span>
-
-        <p>There were picnic grounds at Broadway and Chauncey Street. The circus pitched tents at Saratoga Park, which was lit by gas lamps. Broadway was paved with cobblestone and, at Christmastime, prettily decorated with Yuletide green amongst attractive storefront displays. Streetcars were pulled along train tracks in the middle of the road by horses.</p>
-
-        <p>Near Myrtle Ave and Broadway kids would gather flowers in the Spring and Summer, and fruit from the orchards in the Fall. In the Winter, they coasted down its snow-covered slopes. They would play baseball games in empty fields which had yet to become roads; they would build fires and roast spuds — sweet cliners, yams, to you.</p>
-
-        <p>They would steal rides on the train to Canarsie. There was a little boy who used to sell homemade ice cream candy for a penny a stick on the Canarsie trains — remember the lil' feller?</p>
-
-        <span class="citation">W. Burguin · Brooklyn Daily Eagle, Nov 20, 1938 · Page 42</span>
-
-        <blockquote>
-          <p>"When all were in place we set fire to them. And was that a blaze — it even awakened Red, the cop, who tried to chase the entire neighborhood away from it. There were no buildings near enough in danger of getting afire. We voted it a grand success."</p>
-        </blockquote>
-
-        <span class="citation">Brooklyn Daily Eagle, Jun 24, 1951 · Page 34</span>
-
-        <h3 class="newspaper-col-head">Built on a Farm, 1888–1889</h3>
-
-        <p>Chauncey Street and Halsey Street elevated train stations opened in the summer of 1885. Bushwick was changing in what must have seemed like an instant. Some time during 1888–1889, on what was once a farm owned by William Covert, an ornate four-story brick building was constructed at 1643 Broadway — which still stands today, housing Covert Coffee.</p>
-
-        <p>The address first appears listed for sale in 1901 — described as "a 4 story double flat and store." An identical building was built next door, the corner lot presumed occupied.</p>
-
-        <span class="citation">Brooklyn Daily Eagle, Fri Jan 18, 1901 · Page 12</span>
-
-      </div>
-
-      <div class="newspaper-head-break">Bohack's Corner Grocery · 1889 – 1920s</div>
-
-      <div class="newspaper-cols">
-
-        <p>First of all businesses to utilize the corner retail space at 1643 Broadway was <em>H.C. Bohack Co., Grocers</em>. Henry C. Bohack immigrated to Brooklyn from a small seaport, Cuxhaven, Germany at the age of 17. He worked as a grocery store clerk for $15 per month, before opening his first store at Lorimer Street &amp; Broadway on May 25, 1889. He married his wife the day after the store opened — above which they lived.</p>
-
-        <p>By the year 1903, the corner of Covert Street and Broadway was one of ten completely equipped modern stores marketed as Brooklyn's quality grocer — and advertised coffee often:</p>
-
-        <blockquote>
-          <p>"Paramount Blend Coffee. Perfection in quality; perfect aroma; cannot be equalled anywhere for this price. 5 lbs. for $1.15; per lb. 25¢."</p>
-        </blockquote>
-        <span class="citation">The Chat, 12 Mar. 1910, p. 4 — adjusted for inflation: $36.28 and $7.89 respectively.</span>
-
-        <blockquote>
-          <p>"Special Blend Coffee. A direct importation — the most desired coffee with that delicious mellow flavor to delight the most particular lover of good coffee. 5 lbs. for $1.60."</p>
-        </blockquote>
-
-        <p>Mr. &amp; Mrs. Bohack became prominent Brooklynites, well known in the 18th and 25th wards. On Friday August 18, 1893, after a fire on Cooper Street burned 17 houses and rendered 25 families homeless, groceries were provided free of charge by H.C. Bohack.</p>
-
-        <p>On Thursday November 21, 1901, after Mr. &amp; Mrs. Bohack returned to Brooklyn from an eight-month trip in Europe, a surprise party was organized — a full band serenaded the couple outside their home at the corner of Broadway and Putnam, before they were brought to Stanwix Hall, where two hundred employees and business associates waited. Dancing was afterward indulged and a genuine German supper was enjoyed.</p>
-
-        <p>H.C. Bohack Co. continued its successful expansion throughout the city during the first half of the 20th century. While the location at Covert Street &amp; Broadway did not last long, the Bohack brand survived until 1977, even being featured in the 66th episode of <em>The Sopranos</em> on HBO.</p>
-
-      </div>
-
-      <div class="newspaper-head-break">Flower Markets, Fruit Stands &amp; The H-O Drug Co. · 1920s–1940s</div>
-
-      <div class="newspaper-cols">
-
-        <p>The address first appears in newspaper advertisements as one of five locations of Jay Pee Flower Markets during 1926. The flower market advertised a location at this address for two years.</p>
-
-        <span class="citation">Thu, Apr 01, 1926 · Brooklyn Daily Eagle · Page 17</span>
-
-        <p>Starting around 1928, the corner unit was home of a fruit and vegetable market. A help-wanted listing read: <em>"Christian young man as clerk in fruit and vegetable market, salary $15. Duley, 1643 Broadway."</em> In a photograph taken in the 1940s — the first known photograph of the building — the market is open for business.</p>
-
-        <span class="citation">The Chat, Saturday Jun 30, 1928 · p. 34</span>
-
-        <p>Proprietor Mr. W.J. O'Shaughnessy started H.O. Drug Co. in the early 1900s and built it into an institution in the neighborhood. Everyone would go there for all kinds of medicine and drug store supplies. Customers went out of their way in the Bushwick section to trade at the H-O Drug Store. They stocked all sorts of medical supplies and novelties, and advertised delivery by automobile as a new and innovative service.</p>
-
-        <p>Home to a real estate office, Bushwick Realty Co., during 1923.</p>
-
-        <p>By Saturday July 1, 1950, another business had come and was on its way out in an unfortunate hurry: <em>"Luncheonette-Custard Store; corner location; quick sale account of sickness. 1643 Broadway."</em></p>
-
-        <span class="citation">Sat, Jul 01, 1950 · Page 10</span>
-
-        <p>In 1957, another grocery store had taken up shop, with The Williamsburg News reporting notice of a license to sell beer at retail at 1643 Broadway, Brooklyn, Kings County.</p>
-
-      </div>
-
-      <div class="newspaper-pull">"Bushwick was changing in what must have seemed like an instant to the neighborhood residents."</div>
-
-      <div class="newspaper-cols">
-
-        <h3 class="newspaper-sub-head">The Burning Bush · 1960s–1980s</h3>
-
-        <p>During the following two decades, the neighborhood north of Covert Coffee, the 28th precinct, had devolved into as much a neighborhood of rats, stray dogs, and burned-out buildings as it was of people — "a part of Brooklyn that few people see anymore, a battleground for the police and young street criminals."</p>
-
-        <span class="citation">NBC News, 1976</span>
-
-        <p>Young men would set fire to vacant buildings for fun in the "Burning Bush," as it was called by local gangs — the Devil's Rebels, Latin Tops, Savage Skulls, Tomahawks, Jolly Stompers, and Black Pearls.</p>
-
-        <p>The 1980s were rock bottom for the Broadway-Bushwick corridor. This block was not unique, with each building entirely boarded up, lying vacant if not being used as a shooting gallery. Drug use and crime were constant — everything from petty theft to gruesome murders happening along the elevated tracks.</p>
-
-        <h3 class="newspaper-sub-head">Rental History</h3>
-
-        <p>Rental units have always occupied the space above Covert Coffee, while rent prices have fluctuated dramatically:</p>
-
-        <p><em>August 19, 1916:</em> "Six rooms and bath, rent $17. 1643 Broadway, apply on premises." — Adjusted for inflation, equal to $487.12 as of March 2024.</p>
-
-        <p><em>December 11, 1926:</em> "4 and 5 rooms, $20 and $25. 1643 Broadway." — Adjusted for inflation equal to $359.00 and $448.75.</p>
-
-        <h3 class="newspaper-sub-head">Neighborhood Stories</h3>
-
-        <p>During 1909, a 12-year-old boy named Frank Bundy living at 3 Covert Street was charged with robbery. <em>"Patrolman Russel pressed a charge of robbery against Frank Bundy. The lad was held for examination. According to Officer Russel, the youngster held up William Eagleston and George Payed, two small boys from Ridgewood, and robbed them of eleven cents and a penknife."</em></p>
-
-        <p>A cool burglar — Times Union, Tue, Oct 30, 1894 — made an appearance at these addresses as well, adding to the neighborhood lore that stretches across more than a century of Brooklyn life.</p>
-
-      </div>
-      </div><!-- /history-lightbox-content -->
-    </div><!-- /history-lightbox-inner -->
-  </div><!-- /history-lightbox -->
-
-  <hr class="section-rule">
-
-  <!-- ══════════════════════════════════════════════════════
-       § 4  THE BUILDING — 1980s
-  ══════════════════════════════════════════════════════ -->
-  <span class="section-label reveal">§ iv — the building — 1980s</span>
-
-  <div class="clippings-section reveal">
-    <div class="clippings-grid" id="eighties-gallery">
-      <!-- populated by JS -->
-    </div>
-  </div>
-
-  <hr class="section-rule">
-
-  <!-- ══════════════════════════════════════════════════════
-       § 5  NEWSPAPER CLIPPINGS
-  ══════════════════════════════════════════════════════ -->
-  <span class="section-label reveal">§ v — newspaper clippings · 1887–1975</span>
-
-  <div class="clippings-section reveal">
-    <div class="clippings-grid" id="clippings-gallery">
-      <!-- populated by JS -->
-    </div>
-  </div>
-
-  <hr class="section-rule">
-
-  <!-- ══════════════════════════════════════════════════════
-       § 6  MAPS
-  ══════════════════════════════════════════════════════ -->
-  <span class="section-label reveal">§ vi — maps · 1880–1907</span>
-
-  <div class="maps-section reveal">
-    <div class="maps-grid">
-      <div class="map-card" onclick="openLightbox('maps',0)">
-        <div class="map-img-wrap">
-          <img src="photos/history/maps/sanborn%20map%201880.jpeg" alt="Sanborn Fire Insurance Map, 1880" loading="lazy">
-        </div>
-        <div class="map-caption">Sanborn Fire Insurance Map · 1880</div>
-      </div>
-      <div class="map-card" onclick="openLightbox('maps',1)">
-        <div class="map-img-wrap">
-          <img src="photos/history/maps/1888%20Sanborn%20Vol%209.jpeg" alt="Sanborn Fire Insurance Map, Vol. 9, 1888" loading="lazy">
-        </div>
-        <div class="map-caption">Sanborn Vol. 9 · 1888</div>
-      </div>
-      <div class="map-card" onclick="openLightbox('maps',2)">
-        <div class="map-img-wrap">
-          <img src="photos/history/maps/1898%20map.jpeg" alt="Map of the neighborhood, 1898" loading="lazy">
-        </div>
-        <div class="map-caption">Neighborhood Map · 1898</div>
-      </div>
-      <div class="map-card" onclick="openLightbox('maps',3)">
-        <div class="map-img-wrap">
-          <img src="photos/history/maps/1898%20key.jpeg" alt="Map key, 1898" loading="lazy">
-        </div>
-        <div class="map-caption">Map Key · 1898</div>
-      </div>
-      <div class="map-card" onclick="openLightbox('maps',4)">
-        <div class="map-img-wrap">
-          <img src="photos/history/maps/1907%20map.jpeg" alt="Map of the neighborhood, 1907" loading="lazy">
-        </div>
-        <div class="map-caption">Neighborhood Map · 1907</div>
-      </div>
-      <div class="map-card" onclick="openLightbox('maps',5)">
-        <div class="map-img-wrap">
-          <img src="photos/history/maps/1907%20key.jpeg" alt="Map key, 1907" loading="lazy">
-        </div>
-        <div class="map-caption">Map Key · 1907</div>
-      </div>
-    </div>
-  </div>
-
-  <footer>
-    covert coffee · 1643 broadway · bushwick, brooklyn · 11207
-  </footer>
-
-  <script>
-  // ── EARLY DAYS GALLERY ────────────────────────────────
-  const EARLY_PHOTOS = [
-    'photos/history/v1/early%20days.webp',
-    'photos/history/v1/1517822_10100875172763824_8811581896649551502_n.webp',
-    'photos/history/v1/10888509_10100875172778794_8122135182119114938_n.webp',
-    'photos/history/v1/11040398_10101114380988624_1443878349808503204_n.webp',
-    'photos/history/v1/11267726_10100998086054604_1648789125103718406_n.webp',
-    'photos/history/v1/11817225_10101081454922724_6267548244285099939_n.webp',
-    'photos/history/v1/11904049_10101085941371844_831117229763057487_n.webp',
-    'photos/history/v1/11998942_10101114380973654_9059087226865773339_n.webp',
-    'photos/history/v1/12195836_10101150216299374_1105613124009199268_n.webp',
-    'photos/history/v1/12316344_919803748067266_1480870731936971481_n.webp',
-    'photos/history/v1/13502635_10101333700001564_6091817249567268934_o.webp',
-    'photos/history/v1/14707965_10101445730965614_834634495966879104_o.webp',
-    'photos/history/v1/15937257_10101554310875604_1774578666174758527_o.webp',
-    'photos/history/v1/16178579_10101569560185864_7285098154539495865_o.webp',
-    'photos/history/v1/10380748_10101138867108244_5867667160940295112_n.webp',
-    'photos/history/v1/47e2b05540ba3d9ce7bf172d0c58e6c4e7c93d4d_573x422_crop.webp',
-    'photos/history/v1/mocha%20java.webp',
-    'photos/history/v1/411873199_18404294116037279_743683065847560319_n.webp',
-  ];
-
-  // ── MAPS ─────────────────────────────────────────────
-  const MAPS = [
-    'photos/history/maps/sanborn%20map%201880.jpeg',
-    'photos/history/maps/1888%20Sanborn%20Vol%209.jpeg',
-    'photos/history/maps/1898%20map.jpeg',
-    'photos/history/maps/1898%20key.jpeg',
-    'photos/history/maps/1907%20map.jpeg',
-    'photos/history/maps/1907%20key.jpeg',
-  ];
-
-  // ── CLIPPINGS ─────────────────────────────────────────
-  const CLIPPINGS = [
-    { src: 'photos/history/clippings/Brooklyn_Times_Union_Sat__Oct_22__1887_.webp',     label: 'Brooklyn Times Union · Oct 22, 1887' },
-    { src: 'photos/history/clippings/Mob%20Story%20in%20Bushwick%20-%20The_Brooklyn_Citizen_Sat__Aug_19__1893_.webp', label: 'Mob Story in Bushwick · Aug 19, 1893' },
-    { src: 'photos/history/clippings/Brooklyn_Times_Union_Tue__Oct_30__1894_.webp',     label: 'Cool Burglar · Oct 30, 1894' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Fri__Jul_10__1896_.webp', label: 'Brooklyn Daily Eagle · Jul 10, 1896' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Fri__Jan_18__1901_.webp', label: 'For Sale: 1643 Broadway · Jan 18, 1901' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Mon__Feb_29__1892_.webp', label: 'Brooklyn Daily Eagle · Feb 29, 1892' },
-    { src: 'photos/history/clippings/Boy%20Fooled%20Uncle%20Sam%20The_Brooklyn_Daily_Eagle_Thu__Oct_8__1903_.webp', label: 'Boy Fooled Uncle Sam · Oct 8, 1903' },
-    { src: 'photos/history/clippings/The_Chat_Sat__Mar_21__1903_.webp',                 label: 'The Chat · Mar 21, 1903' },
-    { src: 'photos/history/clippings/The_Chat_Sat__Nov_21__1903_.webp',                 label: 'The Chat · Nov 21, 1903' },
-    { src: 'photos/history/clippings/Raid%20on%20The%20L%20The_Chat_Sat__Mar_26__1904_.webp',   label: 'Raid on The L · Mar 26, 1904' },
-    { src: 'photos/history/clippings/The_Chat_Sat__Apr_4__1908_.webp',                  label: 'The Chat · Apr 4, 1908' },
-    { src: 'photos/history/clippings/Cooper%20St%20was%20always%20noisy,%20The_Chat_Sat__Oct_3__1908_.webp', label: 'Cooper St Was Always Noisy · Oct 3, 1908' },
-    { src: 'photos/history/clippings/Brooklyn_Times_Union_Fri__Jun_25__1909_.webp',     label: 'Brooklyn Times Union · Jun 25, 1909' },
-    { src: 'photos/history/clippings/The_Chat_Sat__Apr_9__1910_.webp',                  label: 'The Chat · Apr 9, 1910' },
-    { src: 'photos/history/clippings/The_Chat_Sat__Jan_6__1912_.webp',                  label: 'The Chat · Jan 6, 1912' },
-    { src: 'photos/history/clippings/Bohacks%20Honeymoon%20The_Chat_Sat__May_23__1914_.webp', label: "Bohack's Honeymoon · May 23, 1914" },
-    { src: 'photos/history/clippings/The_Chat_Sat__May_20__1916_.webp',                 label: 'The Chat · May 20, 1916' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Mar_6__1921_.webp',  label: 'Brooklyn Daily Eagle · Mar 6, 1921' },
-    { src: 'photos/history/clippings/Christmas%20on%20Broadway%20Brooklyn_Times_Union_Fri__Dec_16__1921_.webp', label: 'Christmas on Broadway · Dec 16, 1921' },
-    { src: 'photos/history/clippings/life%20on%20covertBrooklyn_Times_Union_Fri__Apr_28__1922_.webp', label: 'Life on Covert St · Apr 28, 1922' },
-    { src: 'photos/history/clippings/The_Chat_Sat__Sep_25__1926_.webp',                 label: 'The Chat · Sep 25, 1926' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Fri__Apr_6__1928_.webp',  label: 'Brooklyn Daily Eagle · Apr 6, 1928' },
-    { src: 'photos/history/clippings/7%20Covert%20St%20The_Chat_Sat__Mar_30__1929_.webp',     label: '7 Covert St · Mar 30, 1929' },
-    { src: 'photos/history/clippings/7%20Covert%20The_Chat_Fri__Oct_25__1929_.webp',        label: '7 Covert · Oct 25, 1929' },
-    { src: 'photos/history/clippings/7%20Covert%20The_Chat_Sat__Nov_8__1924_.webp',         label: '7 Covert · Nov 8, 1924' },
-    { src: 'photos/history/clippings/Kidnapped%20and%20Robbed%20at%20Halsey%20The_Standard_Union_Sat__Dec_19__1931_.webp', label: 'Kidnapped at Halsey · Dec 19, 1931' },
-    { src: 'photos/history/clippings/Chauncey%20Vending%20Machine%20Looted%20Brooklyn_Times_Union_Mon__Jul_24__1933_.webp', label: 'Chauncey Vending Machine Looted · Jul 24, 1933' },
-    { src: 'photos/history/clippings/Burguin_s%20Letter%20The_Brooklyn_Daily_Eagle_Sun__Nov_20__1938_.webp', label: "Burguin's Letter · Nov 20, 1938" },
-    { src: 'photos/history/clippings/Bushwick_s%20Close%20to%20My%20Heart%20Memory%20The_Brooklyn_Daily_Eagle_Sun__Nov_19__1939_.webp', label: "Bushwick's Close to My Heart · Nov 19, 1939" },
-    { src: 'photos/history/clippings/Remembering%20The%20Corener%20The_Brooklyn_Daily_Eagle_Sun__Nov_5__1939_.webp', label: 'Remembering The Corner · Nov 5, 1939' },
-    { src: 'photos/history/clippings/Good%20Memories%20The_Brooklyn_Daily_Eagle_Sun__Jan_21__1940_.webp', label: 'Good Memories · Jan 21, 1940' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Jan_21__1940_.webp', label: 'Brooklyn Daily Eagle · Jan 21, 1940' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Aug_20__1944_.webp', label: 'Brooklyn Daily Eagle · Aug 20, 1944' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Feb_25__1945_.webp', label: 'Brooklyn Daily Eagle · Feb 25, 1945' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Jul_22__1945_.webp', label: 'Brooklyn Daily Eagle · Jul 22, 1945' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Dec_15__1946_.webp', label: 'Brooklyn Daily Eagle · Dec 15, 1946' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Jun_12__1949_.webp', label: 'Brooklyn Daily Eagle · Jun 12, 1949' },
-    { src: 'photos/history/clippings/The_Brooklyn_Daily_Eagle_Sun__Oct_11__1903_.webp', label: 'Brooklyn Daily Eagle · Oct 11, 1903' },
-    { src: 'photos/history/clippings/Puerto%20Ricans%20The_Williamsburg_News_Fri__Sep_20__1957_.webp', label: 'Puerto Ricans · Williamsburg News · Sep 20, 1957' },
-    { src: 'photos/history/clippings/Kings_County_Chronicle_Tue__Sep_30__1958_.webp',   label: "Kings County Chronicle · Sep 30, 1958" },
-    { src: 'photos/history/clippings/Lucy_s%20Lunch%20Health%20Code%20Violation%20Daily_News_Tue__Feb_4__1975_.webp', label: "Lucy's Lunch · Daily News · Feb 4, 1975" },
-  ];
-
-  const EIGHTIES_PHOTOS = [
-    { src: 'photos/history/clippings/1980s.webp',           label: '1980s · Broadway-Bushwick corridor' },
-    { src: 'photos/history/clippings/1980s%20up%20close.webp',  label: '1980s · up close' },
-  ];
-
-  // ── BUILD EARLY DAYS ──────────────────────────────────
-  (function buildEarlyGallery() {
-    const grid = document.getElementById('early-gallery');
-    EARLY_PHOTOS.forEach((src, i) => {
-      const cell = document.createElement('div');
-      cell.className = 'gallery-cell';
-      cell.dataset.idx = i;
-      cell.dataset.gallery = 'early';
-      const img = document.createElement('img');
-      img.src = src;
-      img.alt = 'Covert Coffee early days';
-      img.loading = 'lazy';
-      cell.appendChild(img);
-      cell.addEventListener('click', () => openLightbox('early', i));
-      grid.appendChild(cell);
-    });
-  })();
-
-  // ── BUILD 1980s GALLERY ──────────────────────────────
-  (function buildEighties() {
-    const grid = document.getElementById('eighties-gallery');
-    EIGHTIES_PHOTOS.forEach((clip, i) => {
-      const card = document.createElement('div');
-      card.className = 'clipping-card';
-      card.dataset.idx = i;
-      card.addEventListener('click', () => openLightbox('eighties', i));
-
-      const wrap = document.createElement('div');
-      wrap.className = 'clipping-img-wrap';
-      const img = document.createElement('img');
-      img.src = clip.src;
-      img.alt = clip.label;
-      img.loading = 'lazy';
-      wrap.appendChild(img);
-
-      const cap = document.createElement('div');
-      cap.className = 'clipping-caption';
-      cap.textContent = clip.label;
-
-      card.appendChild(wrap);
-      card.appendChild(cap);
-      grid.appendChild(card);
-    });
-  })();
-
-  // ── BUILD CLIPPINGS ───────────────────────────────────
-  (function buildClippings() {
-    const grid = document.getElementById('clippings-gallery');
-    CLIPPINGS.forEach((clip, i) => {
-      const card = document.createElement('div');
-      card.className = 'clipping-card';
-      card.dataset.idx = i;
-      card.addEventListener('click', () => openLightbox('clippings', i));
-
-      const wrap = document.createElement('div');
-      wrap.className = 'clipping-img-wrap';
-      const img = document.createElement('img');
-      img.src = clip.src;
-      img.alt = clip.label;
-      img.loading = 'lazy';
-      wrap.appendChild(img);
-
-      const cap = document.createElement('div');
-      cap.className = 'clipping-caption';
-      cap.textContent = clip.label;
-
-      card.appendChild(wrap);
-      card.appendChild(cap);
-      grid.appendChild(card);
-    });
-  })();
-
-  // ── LIGHTBOX ──────────────────────────────────────────
-  let lbGallery = null, lbIdx = 0;
-
-  function openLightbox(gallery, idx) {
-    lbGallery = gallery;
-    lbIdx = idx;
-    updateLightboxImg();
-    document.getElementById('lightbox').classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeLightbox() {
-    document.getElementById('lightbox').classList.remove('open');
-    document.body.style.overflow = '';
-  }
-
-  function getLbArray() {
-    if (lbGallery === 'early') return EARLY_PHOTOS;
-    if (lbGallery === 'maps') return MAPS;
-    if (lbGallery === 'eighties') return EIGHTIES_PHOTOS;
-    return CLIPPINGS;
-  }
-
-  function updateLightboxImg() {
-    const arr = getLbArray();
-    document.getElementById('lb-img').src = (lbGallery === 'early' || lbGallery === 'maps') ? arr[lbIdx] : arr[lbIdx].src;
-  }
-
-  document.getElementById('lb-close').addEventListener('click', closeLightbox);
-  document.getElementById('lb-prev').addEventListener('click', () => {
-    const arr = getLbArray();
-    lbIdx = (lbIdx - 1 + arr.length) % arr.length;
-    updateLightboxImg();
-  });
-  document.getElementById('lb-next').addEventListener('click', () => {
-    const arr = getLbArray();
-    lbIdx = (lbIdx + 1) % arr.length;
-    updateLightboxImg();
-  });
-  document.getElementById('lightbox').addEventListener('click', e => {
-    if (e.target === e.currentTarget) closeLightbox();
-  });
-  document.addEventListener('keydown', e => {
-    const lb = document.getElementById('lightbox');
-    if (e.key === 'Escape') {
-      document.getElementById('history-lightbox').classList.remove('open');
-      document.getElementById('nav-drawer').classList.remove('open');
-    }
-    if (!lb.classList.contains('open')) return;
-    if (e.key === 'Escape') closeLightbox();
-    if (e.key === 'ArrowLeft')  document.getElementById('lb-prev').click();
-    if (e.key === 'ArrowRight') document.getElementById('lb-next').click();
-  });
-
-  // ── BEFORE / AFTER SLIDER ─────────────────────────────
-  (function initBA() {
-    const wrap = document.getElementById('ba-wrap');
-    const divider = document.getElementById('ba-divider');
-    const handle = document.getElementById('ba-handle');
-    const beforeImg = wrap.querySelector('.ba-before');
-    let dragging = false;
-
-    function setPos(pct) {
-      pct = Math.max(2, Math.min(98, pct));
-      divider.style.left = pct + '%';
-      handle.style.left  = pct + '%';
-      beforeImg.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
-    }
-
-    function getPos(e) {
-      const rect = wrap.getBoundingClientRect();
-      const clientX = e.touches ? e.touches[0].clientX : e.clientX;
-      return ((clientX - rect.left) / rect.width) * 100;
-    }
-
-    wrap.addEventListener('pointerdown', e => {
-      dragging = true;
-      wrap.setPointerCapture(e.pointerId);
-      setPos(getPos(e));
-    });
-    wrap.addEventListener('pointermove', e => {
-      if (dragging) setPos(getPos(e));
-    });
-    wrap.addEventListener('pointerup', () => { dragging = false; });
-    wrap.addEventListener('pointercancel', () => { dragging = false; });
-
-    // init at 50%
-    setPos(50);
-  })();
-
-  // ── SCROLL REVEAL ─────────────────────────────────────
-  (function initReveal() {
-    const obs = new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
-    }, { threshold: 0.08 });
-    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-  })();
-
-  </script>
-
-  <script>
-  fetch('nav.json').then(r => r.json()).then(links => {
-    const c = document.getElementById('drawer-nav-links');
-    if (!c) return;
-    links.forEach(link => {
-      if (link.label === 'Wholesale') {
-        const wrap = document.createElement('div');
-        wrap.className = 'drawer-dropdown';
-        wrap.innerHTML = `
-          <button class="drawer-dropdown-toggle">Wholesale <span class="dd-arrow">›</span></button>
-          <div class="drawer-dropdown-content">
-            <div class="dd-line" style="font-style:italic;">Coming soon!</div>
-            <div class="dd-line"><a href="tel:+17184841555">(718) 484-1555</a></div>
-          </div>`;
-        wrap.querySelector('.drawer-dropdown-toggle').onclick = () => wrap.classList.toggle('open');
-        c.appendChild(wrap);
-      } else {
-        const a = document.createElement('a');
-        a.className = 'drawer-link';
-        a.href = link.href;
-        a.textContent = link.label;
-        if (link.external) { a.target = '_blank'; a.rel = 'noopener'; }
-        c.appendChild(a);
-      }
-    });
-  }).catch(e => console.warn('nav.json:', e));
-  </script>
-
+    <article class="article-inner">
+      <h2 class="newspaper-title" id="article-title">A History of 1643 Broadway</h2>
+      <h3>The Neighborhood Before the Building</h3>
+      <p>The neighborhoods surrounding Covert Coffee are as unique and interesting as any in New York City. Newspapers and fire insurance maps meticulously archived and made available by Brooklyn Public Library offer insight as to what it must have been like here, if you were to visit Covert Coffee during the 1880s.</p>
+      <p>A couple blocks up at Covert and Evergreen was Roth farm, where neighbors would fetch well-water for their houses and local kids would stash scrap wood for bonfires. Four blocks further laid the city line at Irving Ave. There was Ol' Fink's Pond on Central Ave and Schafer Street, which served the neighborhood as a swimming hole (bare) in Summer and skating pond in Winter.</p>
+      <cite>Edgar A. Steup · Brooklyn Daily Eagle, Jan 21, 1940 · Page 48</cite>
+      <p>There were picnic grounds at Broadway and Chauncey Street. The circus pitched tents at Saratoga Park, which was lit by gas lamps. Broadway was paved with cobblestone and, at Christmastime, prettily decorated with Yuletide green amongst attractive storefront displays. Streetcars were pulled along train tracks in the middle of the road by horses.</p>
+      <p>Near Myrtle Ave and Broadway kids would gather flowers in the Spring and Summer, and fruit from the orchards in the Fall. In the Winter, they coasted down its snow-covered slopes. They would play baseball games in empty fields which had yet to become roads; they would build fires and roast spuds: sweet cliners, yams, to you.</p>
+      <p>They would steal rides on the train to Canarsie. There was a little boy who used to sell homemade ice cream candy for a penny a stick on the Canarsie trains. Remember the lil' feller?</p>
+      <cite>W. Burguin · Brooklyn Daily Eagle, Nov 20, 1938 · Page 42</cite>
+      <blockquote>
+        <p>"When all were in place we set fire to them. And was that a blaze – it even awakened Red, the cop, who tried to chase the entire neighborhood away from it. There were no buildings near enough in danger of getting afire. We voted it a grand success."</p>
+      </blockquote>
+      <cite>Brooklyn Daily Eagle, Jun 24, 1951 · Page 34</cite>
+      <h3>Built on a Farm, 1888–1889</h3>
+      <p>Chauncey Street and Halsey Street elevated train stations opened in the summer of 1885. Bushwick was changing in what must have seemed like an instant. Some time during 1888–1889, on what was once a farm owned by William Covert, an ornate four-story brick building was constructed at 1643 Broadway, which still stands today, housing Covert Coffee.</p>
+      <p>The address first appears listed for sale in 1901, described as "a 4 story double flat and store." An identical building was built next door, the corner lot presumed occupied.</p>
+      <cite>Brooklyn Daily Eagle, Fri Jan 18, 1901 · Page 12</cite>
+      <h3 class="article-chapter">Bohack's Corner Grocery · 1889 – 1920s</h3>
+      <p>First of all businesses to utilize the corner retail space at 1643 Broadway was <em>H.C. Bohack Co., Grocers</em>. Henry C. Bohack immigrated to Brooklyn from a small seaport, Cuxhaven, Germany at the age of 17. He worked as a grocery store clerk for $15 per month, before opening his first store at Lorimer Street &amp; Broadway on May 25, 1889. He married his wife the day after the store opened, above which they lived.</p>
+      <p>By the year 1903, the corner of Covert Street and Broadway was one of ten completely equipped modern stores marketed as Brooklyn's quality grocer, and advertised coffee often:</p>
+      <blockquote>
+        <p>"Paramount Blend Coffee. Perfection in quality; perfect aroma; cannot be equalled anywhere for this price. 5 lbs. for $1.15; per lb. 25¢."</p>
+      </blockquote>
+      <cite>The Chat, 12 Mar. 1910, p. 4 · adjusted for inflation: $36.28 and $7.89 respectively.</cite>
+      <blockquote>
+        <p>"Special Blend Coffee. A direct importation – the most desired coffee with that delicious mellow flavor to delight the most particular lover of good coffee. 5 lbs. for $1.60."</p>
+      </blockquote>
+      <p>Mr. &amp; Mrs. Bohack became prominent Brooklynites, well known in the 18th and 25th wards. On Friday August 18, 1893, after a fire on Cooper Street burned 17 houses and rendered 25 families homeless, groceries were provided free of charge by H.C. Bohack.</p>
+      <p>On Thursday November 21, 1901, after Mr. &amp; Mrs. Bohack returned to Brooklyn from an eight-month trip in Europe, a surprise party was organized: a full band serenaded the couple outside their home at the corner of Broadway and Putnam, before they were brought to Stanwix Hall, where two hundred employees and business associates waited. Dancing was afterward indulged and a genuine German supper was enjoyed.</p>
+      <p>H.C. Bohack Co. continued its successful expansion throughout the city during the first half of the 20th century. While the location at Covert Street &amp; Broadway did not last long, the Bohack brand survived until 1977, even being featured in the 66th episode of <em>The Sopranos</em> on HBO.</p>
+      <h3 class="article-chapter">Flower Markets, Fruit Stands &amp; The H-O Drug Co. · 1920s–1940s</h3>
+      <p>The address first appears in newspaper advertisements as one of five locations of Jay Pee Flower Markets during 1926. The flower market advertised a location at this address for two years.</p>
+      <cite>Thu, Apr 01, 1926 · Brooklyn Daily Eagle · Page 17</cite>
+      <p>Starting around 1928, the corner unit was home of a fruit and vegetable market. A help-wanted listing read: <em>"Christian young man as clerk in fruit and vegetable market, salary $15. Duley, 1643 Broadway."</em> In a photograph taken in the 1940s, the first known photograph of the building, the market is open for business.</p>
+      <cite>The Chat, Saturday Jun 30, 1928 · p. 34</cite>
+      <p>Proprietor Mr. W.J. O'Shaughnessy started H.O. Drug Co. in the early 1900s and built it into an institution in the neighborhood. Everyone would go there for all kinds of medicine and drug store supplies. Customers went out of their way in the Bushwick section to trade at the H-O Drug Store. They stocked all sorts of medical supplies and novelties, and advertised delivery by automobile as a new and innovative service.</p>
+      <p>Home to a real estate office, Bushwick Realty Co., during 1923.</p>
+      <p>By Saturday July 1, 1950, another business had come and was on its way out in an unfortunate hurry: <em>"Luncheonette-Custard Store; corner location; quick sale account of sickness. 1643 Broadway."</em></p>
+      <cite>Sat, Jul 01, 1950 · Page 10</cite>
+      <p>In 1957, another grocery store had taken up shop, with The Williamsburg News reporting notice of a license to sell beer at retail at 1643 Broadway, Brooklyn, Kings County.</p>
+      <p class="article-pull">"Bushwick was changing in what must have seemed like an instant to the neighborhood residents."</p>
+      <h3>The Burning Bush · 1960s–1980s</h3>
+      <p>During the following two decades, the neighborhood north of Covert Coffee, the 28th precinct, had devolved into as much a neighborhood of rats, stray dogs, and burned-out buildings as it was of people: "a part of Brooklyn that few people see anymore, a battleground for the police and young street criminals."</p>
+      <cite>NBC News, 1976</cite>
+      <p>Young men would set fire to vacant buildings for fun in the "Burning Bush," as it was called by local gangs: the Devil's Rebels, Latin Tops, Savage Skulls, Tomahawks, Jolly Stompers, and Black Pearls.</p>
+      <p>The 1980s were rock bottom for the Broadway-Bushwick corridor. This block was not unique, with each building entirely boarded up, lying vacant if not being used as a shooting gallery. Drug use and crime were constant: everything from petty theft to gruesome murders happening along the elevated tracks.</p>
+      <h3>Rental History</h3>
+      <p>Rental units have always occupied the space above Covert Coffee, while rent prices have fluctuated dramatically:</p>
+      <p><em>August 19, 1916:</em> "Six rooms and bath, rent $17. 1643 Broadway, apply on premises." Adjusted for inflation, equal to $487.12 as of March 2024.</p>
+      <p><em>December 11, 1926:</em> "4 and 5 rooms, $20 and $25. 1643 Broadway." Adjusted for inflation equal to $359.00 and $448.75.</p>
+      <h3>Neighborhood Stories</h3>
+      <p>During 1909, a 12-year-old boy named Frank Bundy living at 3 Covert Street was charged with robbery. <em>"Patrolman Russel pressed a charge of robbery against Frank Bundy. The lad was held for examination. According to Officer Russel, the youngster held up William Eagleston and George Payed, two small boys from Ridgewood, and robbed them of eleven cents and a penknife."</em></p>
+      <p>A cool burglar (Times Union, Tue, Oct 30, 1894) made an appearance at these addresses as well, adding to the neighborhood lore that stretches across more than a century of Brooklyn life.</p>
+    </article>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <figure>
+      <img alt="">
+      <figcaption aria-live="polite"></figcaption>
+    </figure>
+    <button class="lightbox-close" type="button">ESC / CLOSE</button>
+    <button class="lightbox-previous" type="button" data-step="-1" aria-label="Previous photo">←</button>
+    <button class="lightbox-next" type="button" data-step="1" aria-label="Next photo">→</button>
+  </dialog>
+
+  <footer class="site-footer">covert coffee · 1643 broadway · bushwick, brooklyn · 11207</footer>
 </body>
 </html>

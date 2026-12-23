@@ -1,0 +1,55 @@
+@layer page {
+  .book {
+    padding-block: 36px;
+
+    & + & {
+      border-top: 1px solid var(--line-faint);
+    }
+
+    &:first-child {
+      padding-top: 0;
+    }
+
+    h2 {
+      margin-bottom: 6px;
+      color: var(--text);
+      font-size: clamp(1.3rem, 3.5vw, 1.75rem);
+      font-style: italic;
+      line-height: 1.25;
+    }
+
+    .book-description {
+      margin-block: 16px 18px;
+      font: 300 1rem / 1.82 var(--serif);
+    }
+
+    .chip {
+      margin-top: 16px;
+    }
+  }
+
+  .book-meta {
+    color: var(--text-soft);
+    font: var(--size-micro) / 1.6 var(--mono);
+    letter-spacing: 0.03em;
+
+    &:first-child {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    & + & {
+      margin-top: 6px;
+      font-style: italic;
+    }
+  }
+
+  .book-badge {
+    padding: 2px 8px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+}
