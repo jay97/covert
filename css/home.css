@@ -16,6 +16,10 @@
     }
   }
 
+  .holiday-banner:not([hidden]) + .weather {
+    display: none;
+  }
+
   .open-sign {
     padding: 3px 8px 2px;
     border: 1px solid var(--sign-line);
